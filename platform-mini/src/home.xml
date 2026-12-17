@@ -1,0 +1,17 @@
+<view class="wrap">
+  <navigator class="sky" url="/chart/index?view=daily">
+    <image class="sky-image" src="/assets/hero.jpg" mode="aspectFill"/>
+    <view class="sky-caption">
+      <view>{{year}} 年　{{month}} 月　{{day.weekday}}</view>
+      <view class="term"><text class="numeral">{{date}}</text>　{{day.term}}</view>
+      <view>农历{{day.lunar}}　·　{{day.ganzhi}}日</view>
+      <text class="open-book">翻开我的黄历　→</text>
+    </view>
+  </navigator>
+  <navigator class="door" wx:for="{{entries}}" wx:key="name" url="/{{item.page}}/index{{item.query}}">
+    <image class="symbol" src="/assets/{{index}}.png" mode="aspectFit"/>
+    <view class="door-label"><view class="strong">{{item.name}}</view><view>{{item.detail}}</view></view>
+    <text class="next">›</text>
+  </navigator>
+  <view class="foot">传统历法与日常灵感小记</view>
+</view>

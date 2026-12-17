@@ -1,0 +1,23 @@
+[
+  {
+    "name": "今日黄历",
+    "detail": "看看今天的配色、方位和三件小事",
+    "page": "chart",
+    "query": "?view=daily",
+    "href": "/daily"
+  },
+  {
+    "name": "八字与紫微",
+    "detail": "用出生时间排出四柱和十二宫",
+    "page": "chart",
+    "query": "",
+    "href": "/chart"
+  },
+  {
+    "name": "塔罗手记",
+    "detail": "抽一组原创牌，或遇见你的牌灵",
+    "page": "tarot",
+    "query": "",
+    "href": "/draw"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "strengthShort": {
+    "weak": "底色温润清灵，喜柔和生扶",
+    "strong": "底色厚实充沛，喜清朗疏泄",
+    "neutral": "四柱气韵中和，顺时节微调最宜"
+  },
+  "sihuaPhrases": {
+    "禄": "，又逢「{star}」化禄，气韵轻快顺手",
+    "权": "，又逢「{star}」化权，做事更有笃定感",
+    "科": "，又逢「{star}」化科，思绪偏清亮妥帖",
+    "忌": "，遇「{star}」化忌轻拂，放慢半拍更稳当",
+    "平": "，整体平稳舒缓，没有额外催促"
+  },
+  "templates": [
+    "你是{master}日主（{strengthShort}）。今天是{term}里的{ganzhi}日，添一分{elementLabel}最能让这一天舒展开来，所以为你挑了{color}（{accent}点缀）、数字 {number} 与{direction}。",
+    "今天流日落在本命「{focus}宫」{sihuaPhrase}；叠加你的本命日支与今日地支「{relationLabel}」，前两件小事为你侧重「{focusGroup}」与日常节奏。",
+    "你的命宫由「{star}」坐照，第三件小事特意贴合你的性情留作今晚的小安顿，忙完记得顺手照料好自己。"
+  ]
+}

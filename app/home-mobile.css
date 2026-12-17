@@ -1,0 +1,31 @@
+body:has(.observatory) {background:#0e1023}
+.observatory {width:min(1080px,92%);margin:auto;color:#f5ecdb;min-height:100svh;padding-bottom:30px}
+.observatory a {color:inherit;text-decoration:none}
+.observatory header,.observatory nav,.observatory footer,.night-doors>a {display:flex;align-items:center}
+.observatory header {padding:25px 0;justify-content:space-between}
+.observatory .brand,.night-doors h2 {font:500 22px/1.4 var(--serif);letter-spacing:.08em}
+.observatory .brand:before {content:'✦';font-size:18px;color:#f1c688;margin-right:10px}
+.observatory nav,.observatory footer {gap:22px;font-size:14px;color:#d0cce0}
+.observatory .sky-almanac {display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:5%;aspect-ratio:2.58;border:1px solid #866a566e;border-radius:22px;background:#161a36 var(--night-sky) center 52%/cover;box-shadow:0 16px 54px #06081775}
+.sky-almanac>span {font-size:15px;letter-spacing:.08em;color:#ead4b3}
+.sky-almanac h1 {font:400 clamp(82px,10vw,130px)/1.05 Georgia,serif;margin:4px 0 12px;letter-spacing:-.045em}
+.sky-almanac h1 small {font:400 28px/1.2 var(--serif);color:#ffd797;margin-left:20px;letter-spacing:.1em}
+.sky-almanac p {color:#eee6d8;letter-spacing:.09em}
+.sky-almanac b {margin-top:30px;padding:12px 22px;border-radius:28px;background:linear-gradient(120deg,#ffe4ae,#e3ad77);color:#251e2d;font-size:15px;font-weight:600}
+.night-doors {display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:22px 0}
+.night-doors>a {background:linear-gradient(130deg,#262943,#181b34);position:relative;gap:18px;padding:28px 22px;border-radius:16px;border:1px solid #41435c;transition:background .2s,transform .2s}
+.night-doors>a:hover,.night-doors>a:focus-visible {background:#303353;transform:translateY(-3px);border-color:#b59574}
+.night-doors>a:active,.sky-almanac:active b {transform:scale(.98)}
+.night-doors img {width:54px;flex:none}
+.night-doors h2 {font-size:21px}
+.night-doors span {color:#c1a481;font:24px Georgia;margin-left:auto}
+.night-doors p {color:#bfbfd2;font-size:14px;line-height:1.7;margin:7px 0 0}
+.observatory footer {justify-content:center;padding-top:14px;font-size:13px;color:#aaaac1}
+@media(max-width:950px){.night-doors{grid-template-columns:1fr;gap:12px}.night-doors>a{padding:20px}.sky-almanac b{margin-top:20px}}
+@media(max-width:620px){
+.observatory header {padding:19px 0}.observatory .brand {font-size:17px}.observatory nav{gap:14px;font-size:13px}
+.observatory .sky-almanac {aspect-ratio:auto;min-height:263px;background-position:78% 50%;padding:22px;background-image:linear-gradient(90deg,#141630ba,transparent 72%),var(--night-sky)}
+.sky-almanac h1 {font-size:76px}.sky-almanac h1 small {font-size:21px;margin-left:14px}.sky-almanac p,.sky-almanac>span{font-size:13px;letter-spacing:.02em}
+.sky-almanac b{font-size:14px;margin-top:26px;padding:10px 17px}
+.night-doors {margin:16px 0}.night-doors>a{padding:20px 14px;gap:14px}.night-doors img{width:49px}.night-doors h2{font-size:20px}.night-doors p{font-size:13px;margin:4px 0 0}.observatory footer{gap:14px;font-size:12px}
+}

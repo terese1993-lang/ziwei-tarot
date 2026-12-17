@@ -1,0 +1,128 @@
+.tarot-themes {
+  display:flex; align-items:stretch; margin:10px 0 20px;
+  border:1px solid var(--border); padding:3px; gap:3px; background:var(--sheet);
+}
+.tarot-themes button {
+  flex:1; min-height:42px; border:0; border-radius:2px;
+  color:var(--pine); background:transparent; font-weight:600;
+}
+.tarot-themes button[aria-pressed=true] {color:#fff5d7;background:#21483e}
+.cyber-world .dream-scene {background-position:68% 55%}
+.cyber-world .spread-dais {background-position:70% 60%}
+.cyber-world .scene-title {max-width:65%}
+.ticket-area {margin:0 0 16px;scroll-margin-top:max(8px,var(--host-top,0px))}
+.cyber-ticket {
+  --mint:#badacc; --ticket-ink:#173c36;
+  position:relative; border:1px solid #738479; border-radius:3px;
+  background:#fcf7e8; color:var(--ticket-ink); overflow:hidden;
+  padding:0 clamp(16px,4vw,26px) 14px;
+}
+.ticket-band {
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  margin:0 clamp(-26px,-4vw,-16px); padding:9px clamp(16px,4vw,26px);
+  color:#f8edc8; background:#183e39; font-size:13px; letter-spacing:.09em;
+}
+.ticket-band::after {
+  content:''; order:1; flex:1; height:7px; opacity:.65;
+  background:repeating-linear-gradient(90deg,#bdd2a3 0 1px,transparent 1px 7px);
+}
+.ticket-band span:last-child {order:2;color:var(--mint)}
+.ticket-head {display:flex; gap:15px; align-items:center; margin:16px 0 10px}
+.ticket-head img {width:48px;height:auto;border:1px solid #9b9876;border-radius:2px}
+.ticket-head small {font-size:13px;color:#765036}
+.cyber-ticket .ticket-head h2 {margin:2px 0;color:var(--ticket-ink);font-size:clamp(23px,5vw,32px)}
+.cyber-ticket p {font-size:16px;line-height:1.75;overflow-wrap:anywhere}
+.cyber-ticket .ticket-image {color:#43544a}
+.ticket-task {margin:14px 0 16px;padding:12px 15px;border-left:3px solid #a45335;background:#ebe9d8}
+.cyber-ticket h3 {font-size:17px;color:#783c28;margin:0 0 4px}
+.ticket-poll {min-width:0;border:0;padding:0;margin:12px 0}
+.ticket-poll legend {padding:0;margin-bottom:6px;font-weight:600}
+.ticket-poll>div {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.cyber-ticket .ticket-poll button {padding-inline:3px;font-size:14px;line-height:1.35}
+.ticket-poll button,.ticket-share button,.ticket-open {
+  border:1px solid #829589; border-radius:2px; background:#fffaf0;
+  color:var(--ticket-ink); padding:7px 10px; min-height:44px;
+}
+.ticket-poll button[aria-pressed=true],.ticket-share button {background:#1c4b40;color:#fff3d6}
+.ticket-response {border-left:2px solid #678b73;padding:4px 12px;margin:12px 0}
+.ticket-response p+p {margin-top:6px}
+.ticket-share {display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px dashed #a5aa92;margin-top:14px;padding-top:12px}
+.ticket-share small {color:#526455}
+.ticket-teaser {display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #9aa58b;border-left:4px solid #3e6659;background:#eeefdf;padding:10px 12px}
+.ticket-teaser small {color:#496457}
+.ticket-teaser h2 {font-size:20px}
+.ticket-open {flex-shrink:0;background:var(--sheet);font-size:14px}
+.ticket-area>p[role=status] {margin:6px 0;color:var(--pine)}
+.card-basics {margin:12px 0 0;color:var(--pine);font-size:14px}
+.card-basics summary {cursor:pointer;min-height:40px;display:list-item;align-content:center}
+.card-assessment {border-top:1px solid #b8b9a3;padding:14px 0 4px}
+.card-assessment p {margin:4px 0 10px}
+.card-assessment button {min-height:44px;border:1px solid #849386;border-radius:3px;background:#fffbef;color:#183e39;font:inherit;padding:6px 12px}
+.card-assessment button[aria-pressed=true],.assessment-steps button:last-child {background:#214b40;color:#fff4dc}
+.card-assessment button:disabled {opacity:.45}
+.card-assessment fieldset {border:0;margin:0;padding:0;min-width:0}
+.card-assessment legend,.card-assessment summary {font-size:14px;color:#4c6659}
+.card-assessment legend {padding:0;margin-bottom:8px}
+.card-assessment summary {cursor:pointer;padding:12px 0 4px}
+.card-assessment details a {text-decoration:underline}
+.answer-scale {display:flex;flex-wrap:wrap;gap:6px}
+.assessment-steps {display:flex;justify-content:space-between;margin-top:12px}
+.trait-results {display:grid;gap:4px}
+.trait-results button {display:grid;grid-template-columns:5.25em minmax(0,1fr) 3.25em;align-items:center;gap:8px;text-align:left}
+.trait-track {height:7px;background:#d6d5bf;overflow:hidden}
+.trait-track i {display:block;height:100%;background:#476b58}
+.trait-results button[aria-pressed=true] .trait-track {background:#456459}
+.trait-results button[aria-pressed=true] .trait-track i {background:#e2d29e}
+.trait-results strong {font:600 14px/1.2 system-ui,sans-serif;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.trait-reading {background:#f1eddc;border-left:3px solid #8f583b;padding:12px;margin:12px 0;scroll-margin-top:max(8px,var(--host-top,0px))}
+.trait-reading h4 {font-family:SimSun,serif;font-size:19px;color:#603f2c;margin:0 0 8px}
+.trait-reading h5 {margin:6px 0 0;font-size:14px;color:#65432e}
+.trait-observation {border-block:1px dashed #a5a58c;padding:2px 0;margin:8px 0}
+.card-assessment h3[tabindex] {scroll-margin-top:max(8px,var(--host-top,0px))}
+.review-jump {display:block;font-size:14px;margin-bottom:8px}
+.review-jump select {display:block;width:100%;min-height:44px;background:#fffaf0;color:#214b40;border:1px solid #849386;font:inherit}
+.card-assessment fieldset {scroll-margin-top:max(8px,var(--host-top,0px))}
+.card-assessment [tabindex="-1"]:focus-visible {outline:2px solid #8e8660;outline-offset:1px}
+.spirit-desk .card-assessment {border:0;padding-top:14px}
+.card-assessment button.spirit-start,.spirit-result .spirit-invite button {width:100%;background:#214b40;color:#fff5d8}
+.spirit-invite {margin:8px 0}
+.spirit-invite button {width:100%}
+.spirit-result {border-bottom:1px solid #a7ab91;margin:0 0 18px;padding:0 0 12px}
+.spirit-result h3 {font:600 clamp(22px,5vw,30px)/1.4 SimSun,serif}
+.spirit-portrait {display:flex;align-items:center;gap:14px;margin:12px 0}
+.spirit-portrait img {width:clamp(65px,21vw,100px);height:auto;border:1px solid #887e63}
+.spirit-portrait p {margin:0;flex:1}
+.spirit-result h4 {margin:8px 0 2px;color:#74472e}
+.ticket-secondary {margin:12px 0 0;border-top:1px dashed #abad97}
+.ticket-secondary summary {padding:12px 0;color:#456050;cursor:pointer}
+.ticket-secondary button {min-height:44px;border:1px solid #899383;background:#fff9e8;color:#275043}
+@media (max-width:520px) {
+  .journal .journal-nav {height:auto;min-height:48px;display:flex;flex-wrap:wrap;gap:0 12px}
+  .journal .journal-nav>div {display:flex;gap:2px;flex-wrap:wrap}
+  .journal .journal-nav>div>a {min-height:44px;min-width:40px;padding:0 2px;display:inline-grid;place-items:center}
+}
+@media (max-height:490px) {
+  .tarot-themes {margin-block:6px 12px}
+  .ticket-head {margin-block:10px 8px}
+  .ticket-head img {width:39px}
+}
+.scenario-actions {display:grid;gap:5px;margin:8px 0}
+.card-assessment .scenario-actions button {text-align:left;padding:6px 12px;line-height:1.4}
+@media(max-width:390px){
+  .journal .journal-nav {column-gap:4px}
+  .journal-nav .journal-brand {font-size:16px}
+  .journal-nav .journal-brand span {display:none}
+}
+@media(max-width:350px){
+  .journal .journal-nav>div>a {min-width:36px}
+  .journal-nav .journal-brand {font-size:15px}
+}
+.question-answer button {min-height:44px;padding:4px 12px;border:1px solid var(--border,#8a9c91);color:var(--pine,#214b40);background:var(--sheet,#fffaf0);border-radius:3px}
+.question-answer h2 {scroll-margin-top:max(8px,var(--host-top,0px))}
+.card-assessment .scenario-question {line-height:1.55;margin-bottom:10px}
+@media(max-height:420px){
+  .card-assessment fieldset>div[aria-hidden=true] {display:none}
+  .card-assessment .scenario-question {font-size:16px;line-height:1.4;margin-bottom:4px}
+  .card-assessment .scenario-actions {gap:3px;margin:4px 0}
+  .card-assessment .assessment-steps {margin-top:5px}
+}

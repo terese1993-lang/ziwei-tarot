@@ -1,0 +1,5 @@
+export function JournalNav({toy=false,active='tarot'}:{toy?:boolean;active?:'tarot'|'coins'|'lots'|'ziwei'|'daily'}) {
+  if(process.env.NEXT_PUBLIC_TAROT_ONLY==='1')return <nav className="journal-nav" aria-label="塔罗首页"><a className="journal-brand" href="./index.html"><span aria-hidden="true">✳</span>赛博星盘测试</a></nav>;
+  return <nav className="journal-nav" aria-label="手记导航"><a className="journal-brand" href={toy?'./index.html' :process.env.NEXT_PUBLIC_BASE_PATH+'/'}><span aria-hidden="true">✳</span>赛博星盘测试</a>
+    <div><a aria-current={active==='tarot'?'page':undefined} href={toy?'./index.html' :process.env.NEXT_PUBLIC_BASE_PATH+'/draw/'}>塔罗</a><a aria-current={active==='ziwei'?'page':undefined} href={toy?'./index.html?view=ziwei' :process.env.NEXT_PUBLIC_BASE_PATH+'/chart/'}>八字紫微</a><a aria-current={active==='daily'?'page':undefined} href={toy?'./index.html?view=daily' :process.env.NEXT_PUBLIC_BASE_PATH+'/daily/'}>黄历</a>{!toy&&<a href={process.env.NEXT_PUBLIC_BASE_PATH+'/account/'}>手记</a>}</div></nav>;
+}

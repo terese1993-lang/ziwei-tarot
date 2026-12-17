@@ -1,0 +1,51 @@
+<view class="wrap">
+<view class="title">{{daily?'今日黄历':'我的命盘'}}</view>
+<block wx:if="{{daily && mode==='notice'}}"><view class="leaf">
+  <picker mode="date" start="{{first}}" end="{{last}}" value="{{day.date}}" bindchange="choose"><view class="heading">{{day.date}} · {{day.weekday}} ▾</view></picker>
+  <view>农历{{day.lunar}} · {{day.ganzhi}}日 · {{day.term}}</view>
+  <view>下个节气　{{day.next}}</view>
+  <view class="pills"><button bindtap="move" data-step="-1" disabled="{{day.date===first}}">前一天</button><button bindtap="today">今天</button><button bindtap="move" data-step="1" disabled="{{day.date===last}}">后一天</button></view>
+</view></block>
+<block wx:if="{{mode==='notice'}}"><view class="paper">挑一次出生日期和时分，就能一起看八字、紫微和每天的专属黄历。出生时间只在本页计算，离开后清空。</view><button class="primary" bindtap="example">先看示例盘</button><button bindtap="personal">填写我的出生时间</button></block>
+<block wx:if="{{mode==='form'}}"><picker mode="date" start="1900-01-01" end="{{lastDate}}" value="{{date}}" data-field="date" bindchange="change"><view class="option">出生日期　{{date}}</view></picker><picker wx:if="{{!unknown}}" mode="time" value="{{time}}" data-field="time" bindchange="change"><view class="option">出生时分（东八区标准时）　{{time}}</view></picker><view class="option">暂时不确定出生时分 <switch checked="{{unknown}}" data-field="unknown" bindchange="change"/></view>
+<picker range="{{genders}}" value="{{gender}}" data-field="gender" bindchange="change"><view class="option">性别　{{genders[gender]}}</view></picker>
+<picker range="{{provinces}}" value="{{province}}" data-field="province" bindchange="change"><view class="option">省份　{{provinces[province]}}</view></picker><picker wx:if="{{province}}" range="{{cities}}" value="{{city}}" data-field="city" bindchange="change"><view class="option">城市　{{cities[city]}}</view></picker><button class="primary" bindtap="calculate">展开命盘与今日黄历</button></block>
+
+<block wx:if="{{mode==='chart'}}">
+  <view class="hint">{{sample?'示例盘 · 1994-05-12 08:00':'本次星盘'}} · {{summary}}</view>
+  <view class="paper" wx:if="{{profile}}">
+    <view class="columns"><view class="pick" wx:for="{{profile.pillars}}" wx:for-index="index" wx:key="index">{{index===0?"年柱":index===1?"月柱":index===2?"日柱":"时柱"}}<text>{{item}}</text></view></view>
+    <view>{{profile.clock}}</view>
+    <view>{{profile.master}}日主 · {{profile.strength}}　用{{profile.use}} · 喜{{profile.like}}</view>
+    <view>{{profile.distribution}}</view><view>{{profile.palace}}</view>
+    <view wx:for="{{profile.warnings}}" wx:key="*this">{{item}}</view>
+  </view>
+  <view class="paper" wx:else>三柱参考　{{partial}}。星盘暂按子时展开。等你问清出生时分，就能补齐第四柱，翻看专属黄历了。</view>
+  <view class="pills"><button wx:if="{{guide}}" bindtap="switchView">{{daily?'查看紫微十二宫':'查看专属每日黄历'}}</button><button wx:if="{{!sample}}" bindtap="edit">修改资料</button></view>
+  <block wx:if="{{daily && guide}}"><block wx:if="{{guide}}">
+  <view class="heading">你的节气历笺</view>
+  <view class="leaf">
+  <picker mode="date" start="{{first}}" end="{{last}}" value="{{day.date}}" bindchange="choose"><view class="heading">{{day.date}} · {{day.weekday}} ▾</view></picker>
+  <view>农历{{day.lunar}} · {{day.ganzhi}}日 · {{day.term}}</view>
+  <view>下个节气　{{day.next}}</view>
+  <view class="pills"><button bindtap="move" data-step="-1" disabled="{{day.date===first}}">前一天</button><button bindtap="today">今天</button><button bindtap="move" data-step="1" disabled="{{day.date===last}}">后一天</button></view>
+</view>
+  <view class="paper">
+    <view class="picks">
+      <view class="pick">颜色<text><text class="dot" style="background:{{guide.hex}}"></text>{{guide.color}}</text>点缀 · {{guide.accent}}</view>
+      <view class="pick">数字<text>{{guide.number}}</text></view>
+      <view class="pick">方位<text>{{guide.direction}}</text></view>
+    </view>
+    <view wx:for="{{guide.tips}}" wx:key="*this">{{item}}</view>
+  </view>
+  <view class="heading">适合做的小事</view>
+  <view class="hint">{{guide.theme}}</view>
+  <view class="action" wx:for="{{guide.actions}}" wx:key="*this"><text>0{{index+1}}</text>{{item}}</view>
+  <view class="hint">{{guide.less}}</view>
+  <button class="fold" bindtap="explain">{{expanded?'▾':'▸'}}　看看这些建议是怎么来的</button>
+  <view class="paper" wx:if="{{expanded}}"><view wx:for="{{guide.reasons}}" wx:key="*this">{{item}}</view></view>
+  <view class="hint">{{guide.notice}}</view>
+</block></block>
+  <block wx:else><view class="heading">紫微十二宫</view><view class="grid"><button wx:for="{{palaces}}" wx:key="name" class="{{item.name===palace.name?'chosen':''}}" data-i="{{index}}" bindtap="inspect">{{item.name}} · {{item.branch}}</button></view><view class="paper"><view class="heading">{{palace.name}}</view>{{palace.stars}}</view></block>
+</block>
+<view wx:if="{{error}}" class="paper">{{error}}</view><button wx:if="{{mode!=='notice'}}" bindtap="clear">{{sample?'返回选择资料':'清除本次资料'}}</button></view>

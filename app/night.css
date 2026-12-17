@@ -1,0 +1,39 @@
+:root {
+ --serif:Georgia,"Songti SC","STSong","SimSun",serif;
+ --midnight:#0e1023;--night-panel:#1a1d35;--night-raised:#252942;--night-line:#41445f;
+ --night-gold:#f1c88f;--night-ink:#f4ebdc;--night-soft:#c2c3d9;
+ --night-sky:linear-gradient(90deg,#0f132dbb,transparent 72%),var(--night-sky);
+ --sunset:linear-gradient(115deg,#ffe1ab,#e6ae79)
+}
+html body:has(:is(.local-home,.desk,.journal,.account-page,.login-page,.observatory)) {background:var(--midnight);color:var(--night-ink)}
+html body :is(.desk.local-main.natal-web,.journal.print-journal.dream-world,.account-page,.login-page,.local-home){
+ --bg-0:var(--midnight);--bg-1:var(--night-panel);--bg-2:var(--night-raised);
+ --paper:var(--bg-0);--sheet:var(--bg-1);--ink:var(--night-ink);--muted:var(--night-soft);--border:var(--night-line);
+ --gold:var(--night-gold);--pine:var(--gold);--wood:#493955;--rust:var(--gold);--brass:#f3ca94;
+ --tx-0:var(--ink);--tx-1:#e7e2e5;--tx-2:var(--muted);--tx-3:#b9b8d0;--bdr-med:var(--border);--bdr-heavy:#787694;
+ --ac:var(--gold);--ac-bg:#383149;--ac-bdr:#74607a;
+ color-scheme:dark;color:var(--ink);background:var(--midnight)
+}
+:is(.desk,.observatory,.journal,.account-page) :is(button,summary,a,select,input):focus-visible{outline:2px solid #efbf84;outline-offset:3px}
+:is(.desk,.journal,.account-page) button:active {filter:brightness(1.2)}
+html body :is(.desk,.journal.print-journal) .dream-scene {min-height:clamp(155px,28vw,260px);background:var(--night-sky) 78% center/cover;border-radius:17px;border:1px solid var(--night-line)}
+html body :is(.desk,.journal.print-journal) .dream-scene:after {border:0}
+html body :is(.desk,.journal.print-journal) .scene-atmosphere {display:none}
+html body :is(.desk,.journal.print-journal) .scene-title {text-shadow:0 2px 6px #131128;padding:20px;max-width:71%;color:#fff2db}
+html body :is(.desk,.journal.print-journal) .scene-title h1 {font:500 clamp(23px,5.5vw,40px)/1.4 var(--serif);letter-spacing:.08em}
+html body :is(.desk,.journal.print-journal) .scene-title p {font-size:13px;color:#f6ddbc}
+body :is(.account-page,.login-page) :is(.account-header,.account-footer,.account-card,.account-card-title,.account-record,.account-palaces article,.login-form,.account-heading,.account-form){border-color:var(--border);background:transparent;color:var(--ink)}
+body :is(.account-page,.login-page) :is(.account-card,.login-form,.login-card,.account-form,input){background:var(--sheet);border-color:var(--border);color:var(--ink)}
+body :is(.account-page,.login-page) :is(h1,h2,h3,h4,p,small,span,summary,label,pre,.account-muted){color:var(--tx-1)}
+body :is(.account-page,.login-page) :is(a,button,.account-brand){color:var(--gold)}
+body :is(.account-page,.login-page) .account-primary {background:var(--sunset);color:#201a2b!important;border-color:transparent;font-weight:600}
+@media(prefers-reduced-motion:reduce){.night-doors>a,.desk button{transition:none}}
+
+html body .song-report-shell:has(:is(.account-page,.login-page)){background:var(--midnight);color:var(--night-ink)}
+body .login-page .login-card input{background:#292b45;color:var(--ink);border-color:#5e5e78}
+body .local-home .local-card {background:var(--sheet);color:var(--ink);border-color:var(--border)}
+body .local-home :is(button,input,select) {color:var(--ink);background:var(--bg-2);border-color:var(--border)}
+body .local-home .local-muted,body .local-home .local-lead {color:var(--muted)}
+body .local-home a {color:var(--gold)}
+
+body .local-home {overflow-wrap:anywhere}

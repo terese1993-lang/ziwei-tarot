@@ -1,0 +1,189 @@
+.song-report-shell {
+  --bg-0:#f6f6f0; --bg-1:#fffef9; --bg-2:#edf1ea;
+  --tx-0:#273c35; --tx-1:#35483f; --tx-2:#57655d; --tx-3:#7d8980;
+  --ac:#43695e; --ac-dim:#35564c; --ac-bg:#edf2ec; --ac-bdr:#c9d8cf;
+  --bdr-med:#dfe5db; --bdr-heavy:#c7d3c9;
+  --t-bg:#fffef9; --t-surface:#f0f3ed; --t-border:#d5dfd5; --t-gold:#355f51; --t-faint:#566d60;
+  --song-serif:'Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif;
+  min-height:100vh; background:var(--bg-0); color:var(--tx-0); color-scheme:light;
+  font-family:'PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.song-report-shell .personal-report { max-width:1180px; padding:0 40px 64px; margin:auto; }
+.song-toolbar { height:88px; display:flex; align-items:center; justify-content:space-between; gap:20px; border-bottom:1px solid var(--bdr-heavy); }
+.song-brand { display:flex; align-items:center; gap:13px; font:20px var(--song-serif); letter-spacing:.15em; }
+.song-brand small { display:block; margin-top:5px; font:10px 'Microsoft YaHei',sans-serif; letter-spacing:.2em; color:var(--tx-3); }
+.song-seal { color:#9b6251; border:1px solid #ae7b68; font:14px/1.1 var(--song-serif); padding:4px 5px; border-radius:3px; }
+.song-toolbar-actions { display:flex; align-items:center; gap:22px; font-size:12px; }
+.song-report-shell .song-export { display:flex; align-items:center; gap:8px; background:var(--bg-1); border:1px solid var(--ac-bdr); padding:10px 16px; border-radius:8px; font-size:12px; }
+.song-export svg { width:16px; height:16px; }
+.song-report-shell .personal-report .report-hero { border:0; border-radius:0; background:none; padding:52px 0 0; overflow:visible; }
+.song-hero-title { display:flex; justify-content:space-between; align-items:center; gap:40px; padding:0 28px 34px 12px; }
+.song-volume { display:flex; align-items:center; gap:13px; color:var(--tx-3); font-size:11px; letter-spacing:.16em; }
+.song-volume>span { color:var(--ac); }
+.song-volume i { height:1px; width:28px; background:var(--ac-bdr); }
+.song-report-shell .personal-report .report-hero h1 { font:400 clamp(42px,5.1vw,66px)/1.35 var(--song-serif); letter-spacing:.08em; margin:19px 0 24px; }
+.song-report-shell .personal-report .report-hero h1 span { display:block; font:400 17px/1.8 var(--song-serif); letter-spacing:.35em; margin:9px 0 0 4px; color:var(--tx-2); }
+.song-report-shell .report-birth { font-size:13px; letter-spacing:.02em; line-height:1.9; }
+.song-report-shell .report-hero .local-muted { font-size:11px; color:var(--tx-3); }
+.song-cover-art { position:relative; width:205px; flex-shrink:0; opacity:.72; }
+.song-cover-art svg { width:100%; stroke:#c6d2c5; stroke-width:.8; }
+.song-cover-art .song-star-path { stroke:#678777; stroke-width:1; }
+.song-cover-art .song-star-dot { fill:#729280; stroke:none; }
+.song-cover-art>span { position:absolute; top:60%; left:50%; transform:translateX(-50%); font:12px var(--song-serif); letter-spacing:.18em; color:var(--ac); }
+.song-report-shell .report-summary-grid { gap:0; margin:4px 0 0; padding:25px 0; background:var(--bg-1); border-top:1px solid var(--bdr-heavy); border-bottom:1px solid var(--bdr-heavy); }
+.song-report-shell .report-summary-grid article { padding:0 25px; border:0; border-right:1px solid var(--bdr-med); }
+.song-report-shell .report-summary-grid article:last-child { border:0; }
+.song-report-shell .report-summary-grid span { color:var(--tx-3); font-size:11px; }
+.song-report-shell .report-summary-grid strong { color:var(--tx-0); font:400 23px/1.6 var(--song-serif); margin:8px 0; }
+.song-report-shell .report-summary-grid small { color:var(--tx-2); font-size:11px; }
+.song-report-shell .report-section-nav { position:sticky; top:0; display:flex; flex-wrap:nowrap; justify-content:center; gap:48px; padding:0; height:60px; align-items:stretch; background:rgba(246,246,240,.96); backdrop-filter:blur(14px); border-bottom:1px solid var(--bdr-heavy); margin:0 0 52px; overflow:auto; scrollbar-width:none; z-index:40; }
+.song-report-shell .report-section-nav a { position:relative; display:flex; align-items:center; flex-shrink:0; font-size:13px; color:var(--tx-2); }
+.song-report-shell .report-section-nav a[aria-current='location'] { color:var(--ac); font-weight:600; }
+.song-report-shell .report-section-nav a[aria-current='location']::after { content:''; position:absolute; left:0; right:0; bottom:0; height:2px; background:var(--ac); }
+.song-report-shell .personal-report .report-section { margin-bottom:70px; scroll-margin-top:84px; }
+.song-report-shell .report-eyebrow { font-size:10px; color:var(--ac); letter-spacing:.13em; line-height:1.9; }
+.song-report-shell .personal-report .report-section-heading { align-items:center; margin-bottom:28px; }
+.song-report-shell .personal-report .report-section-heading h2 { font:400 29px/1.6 var(--song-serif); letter-spacing:.05em; color:var(--tx-0); margin-top:7px; }
+.song-report-shell .report-section-heading>p { color:var(--tx-3); font-size:12px; max-width:340px; }
+.song-report-shell .report-main-themes { gap:20px; }
+.song-report-shell .report-main-themes article { background:var(--bg-1); padding:28px 26px; border:1px solid var(--bdr-med); border-radius:12px; box-shadow:0 5px 20px #344c3b03; }
+.song-report-shell .report-main-themes article>span { color:#748878; font-size:10px; letter-spacing:.1em; }
+.song-report-shell .report-main-themes h3 { font:400 21px/1.65 var(--song-serif); color:var(--tx-0); margin:16px 0; }
+.song-report-shell .report-main-themes p { font-size:14px; line-height:2; color:var(--tx-2); }
+.song-report-shell .report-main-themes a { color:var(--ac); font-size:11px; margin-top:22px; }
+.song-report-shell .report-chart-grid { grid-template-columns:minmax(0,1.65fr) minmax(265px,1fr); gap:20px; }
+.song-report-shell .report-board-card { padding:22px; border:1px solid var(--bdr-heavy); background:var(--bg-1); border-radius:12px; }
+.song-report-shell [data-chart-grid] { border-radius:5px; box-shadow:none!important; }
+.song-report-shell [data-palace-cell] { min-height:116px!important; padding:9px; }
+.song-report-shell [data-palace-cell][data-highlight='selected'] { background:#e5eee6!important; box-shadow:inset 0 0 0 1.5px #5e8371!important; }
+.song-report-shell [data-palace-cell][data-highlight='related'] { background:#f0f4ec!important; box-shadow:inset 0 0 0 1px #c3d2c2!important; }
+.song-report-shell [data-palace-cell][data-highlight='stage'] { background:#f3f0e5!important; box-shadow:inset 3px 0 0 #a39167!important; }
+.song-report-shell [data-star-level] { color:#3f6453!important; font-weight:600; }
+.song-report-shell [data-star-level='dim'] { color:#87775d!important; }
+.song-report-shell [data-star-level='bright'] { color:#294f40!important; }
+.song-report-shell [data-chart-connectors] line { stroke:#668f7b; stroke-opacity:.55; }
+.song-report-shell [data-chart-connectors] circle { fill:#5c826d; }
+.song-report-shell .report-board-card [class*='text-amber'] { color:#54785e; }
+.song-report-shell .report-board-card [class*='text-sky'] { color:#577a83; }
+.song-report-shell .report-board-card [class*='text-purple'] { color:#897552; }
+.song-report-shell .report-board-card [class*='text-red'] { color:#a76657; }
+.song-report-shell .report-board-card [class*='text-yellow'] { color:#8d7548; }
+.song-report-shell .report-board-card [class*='text-emerald'] { color:#426d50; }
+.song-report-shell .report-board-card [class*='text-blue'] { color:#4f718e; }
+.song-report-shell .report-palace-detail { background:var(--bg-1); border-color:var(--bdr-med); border-radius:12px; padding:25px; max-height:780px; }
+.song-report-shell .report-palace-detail>h3 { font:400 26px var(--song-serif); margin:14px 0; }
+.song-report-shell .report-personal-palace h4 { color:var(--ac); font-size:13px; font-weight:500; }
+.song-report-shell .report-personal-palace p { font-size:14px; line-height:2; }
+.song-report-shell .report-connection-list button { background:transparent; border:0; border-top:1px solid var(--bdr-med); border-radius:0; padding:12px 0; }
+.song-report-shell .report-sihua-grid { gap:12px; }
+.song-report-shell .report-sihua-grid button { border-radius:9px; padding:14px; background:var(--bg-1); }
+.song-report-shell .report-transform { background:#edf2e9; font-weight:500; color:#416747; }
+.song-report-shell .transform-权 { color:#4b6f85; background:#ecf1f3; }
+.song-report-shell .transform-科 { color:#90784c; background:#f5f1e5; }
+.song-report-shell .transform-忌 { color:#a16a5a; background:#f7eee9; }
+.song-report-shell .report-caption { color:var(--tx-3); font-size:11px; }
+.song-report-shell .report-course-layout { grid-template-columns:160px minmax(0,1fr); gap:52px; }
+.song-report-shell .report-reading-index { top:86px; border-color:var(--bdr-heavy); }
+.song-report-shell .report-reading-index a { color:var(--tx-2); font-size:12px; padding:14px 0; gap:13px; }
+.song-report-shell .report-reading-index a>span { color:#8b9b8c; }
+.song-report-shell .personal-report .tianji-personal-readings { max-width:760px; gap:0; background:var(--bg-1); border:1px solid var(--bdr-med); border-radius:12px; overflow:clip; }
+.song-report-shell .personal-report .tianji-personal-readings .tianji-reading { padding:38px 42px 44px; border:0; border-bottom:1px solid var(--bdr-heavy); border-radius:0; background:none; scroll-margin-top:76px; }
+.song-report-shell .personal-report .tianji-personal-readings .tianji-reading:last-child { border-bottom:0; }
+.song-report-shell .personal-report .tianji-personal-readings .tianji-reading>h3 { font:400 27px/1.65 var(--song-serif); color:var(--tx-0); margin:15px 0 24px; }
+.song-report-shell .personal-report .tianji-personal-readings .tianji-reading>p { font-size:16px; line-height:2.05; color:var(--tx-1); border-left:2px solid #9eb5a4; padding-left:18px; letter-spacing:0; }
+.song-report-shell .personal-report .tianji-analysis-step { margin-top:30px; }
+.song-report-shell .personal-report .tianji-analysis-step h4 { font:500 16px/1.8 'Microsoft YaHei',sans-serif; color:var(--ac); margin-bottom:12px; }
+.song-report-shell .personal-report .tianji-analysis-step>p { font-size:15px; line-height:2.1; color:var(--tx-2); }
+.song-report-shell .report-timeline article { border-radius:10px; padding:26px; }
+.song-report-shell .report-timeline .is-current { background:#ecf2e9; border-color:#9bb29e; }
+.song-report-shell .report-timeline h3 { font:400 36px var(--song-serif); }
+.song-report-shell .report-timeline p { font-size:14px; }
+.song-report-shell .report-palace-readings { gap:18px; }
+.song-report-shell .report-palace-readings>article { border-radius:10px; padding:28px; }
+.song-report-shell .report-palace-readings header h3 { font:400 26px var(--song-serif); }
+.song-report-shell .report-palace-readings p { font-size:14px; }
+.song-report-shell .report-palace-links a { font-size:11px; }
+.song-report-shell .report-palace-readings summary { font-size:12px; }
+.song-report-shell .report-four-pillars { gap:14px; }
+.song-report-shell .report-four-pillars article { padding:23px; border-radius:10px; background:var(--bg-1); border-color:var(--bdr-heavy); }
+.song-report-shell .report-four-pillars strong { font:400 37px var(--song-serif); color:var(--ac); margin:16px 0; }
+.song-report-shell .report-strength { background:var(--bg-1); border:1px solid var(--bdr-med); border-radius:12px; padding:34px; }
+.song-report-shell .report-strength-verdict h3 { font:400 27px/1.6 var(--song-serif); }
+.song-report-shell .report-strength p { font-size:14px; }
+.song-report-shell .report-strength h4 { font-size:16px; color:var(--ac); font-weight:500; }
+.song-report-shell .report-elements { border-radius:10px; }
+.song-report-shell .report-footer { padding-top:28px; }
+.song-report-shell .report-footer h2 { font:400 22px var(--song-serif); }
+.song-report-shell .report-footer p { font-size:12px; color:var(--tx-3); max-width:720px; }
+.song-report-shell .report-footer>div { font-size:12px; }
+@media(max-width:1000px){
+  .song-report-shell .personal-report { padding:0 28px 44px; }
+  .song-report-shell .report-chart-grid { grid-template-columns:1fr; }
+  .song-report-shell .report-main-themes { grid-template-columns:1fr; gap:12px; }
+  .song-report-shell .report-main-themes article { padding:24px 26px; }
+  .song-report-shell .report-course-layout { grid-template-columns:1fr; gap:20px; }
+  .song-report-shell .report-reading-index { position:static; display:grid; grid-template-columns:repeat(4,1fr); padding:0; border-top:0; gap:0 20px; }
+  .song-report-shell .report-palace-detail { max-height:none; }
+  .song-report-shell .personal-report .tianji-personal-readings { max-width:none; }
+}
+@media(max-width:600px){
+  .song-report-shell .personal-report { padding:0 18px 36px; }
+  .song-toolbar { height:73px; gap:10px; }
+  .song-brand { font-size:17px; gap:9px; }
+  .song-brand small { font-size:8px; }
+  .song-seal { font-size:12px; padding:3px 4px; }
+  .song-toolbar-actions { gap:13px; font-size:10px; }
+  .song-report-shell .song-export { padding:9px 11px; font-size:11px; }
+  .song-export svg { width:13px; height:13px; }
+  .song-report-shell .personal-report .report-hero { padding:32px 0 0; }
+  .song-hero-title { padding:0 3px 26px; gap:6px; }
+  .song-cover-art { width:104px; margin-right:-4px; }
+  .song-cover-art>span { font-size:8px; letter-spacing:0; }
+  .song-volume { font-size:9px; gap:8px; letter-spacing:.06em; }
+  .song-volume i { width:12px; }
+  .song-report-shell .personal-report .report-hero h1 { font-size:39px; margin:15px 0 18px; letter-spacing:.06em; white-space:nowrap; }
+  .song-report-shell .personal-report .report-hero h1 span { font-size:14px; letter-spacing:.2em; }
+  .song-report-shell .report-birth { font-size:11px; max-width:230px; line-height:1.9; }
+  .song-report-shell .report-hero .local-muted { font-size:10px; }
+  .song-report-shell .report-summary-grid { grid-template-columns:repeat(2,1fr); padding:4px 0; }
+  .song-report-shell .report-summary-grid article { padding:17px 17px; border-bottom:1px solid var(--bdr-med); }
+  .song-report-shell .report-summary-grid article:nth-child(2) { border-right:0; }
+  .song-report-shell .report-summary-grid article:nth-child(n+3) { border-bottom:0; }
+  .song-report-shell .report-summary-grid strong { font-size:21px; margin:7px 0; }
+  .song-report-shell .report-summary-grid span,.song-report-shell .report-summary-grid small { font-size:10px; }
+  .song-report-shell .report-section-nav { justify-content:space-between; gap:20px; margin:0 0 32px; height:52px; }
+  .song-report-shell .report-section-nav a { font-size:12px; }
+  .song-report-shell .personal-report .report-section { margin-bottom:44px; scroll-margin-top:69px; }
+  .song-report-shell .personal-report .report-section-heading { gap:10px; align-items:flex-start; }
+  .song-report-shell .personal-report .report-section-heading h2 { font-size:24px; letter-spacing:.02em; }
+  .song-report-shell .report-section-heading>p { font-size:11px; }
+  .song-report-shell .report-main-themes article { padding:22px; }
+  .song-report-shell .report-main-themes h3 { font-size:21px; }
+  .song-report-shell .report-board-card { padding:12px 8px; }
+  .song-report-shell [data-palace-cell] { min-height:122px!important; padding:7px 4px; }
+  .song-report-shell [data-palace-cell]>div:first-child { font-size:8px; }
+  .song-report-shell [data-chart-center] { padding:8px; gap:10px; }
+  .song-report-shell .report-palace-detail { padding:23px; }
+  .song-report-shell .report-sihua-grid { grid-template-columns:repeat(2,1fr); gap:8px; }
+  .song-report-shell .report-sihua-grid button { padding:12px; gap:8px; }
+  .song-report-shell .report-reading-index { grid-template-columns:repeat(2,1fr); gap:0 15px; }
+  .song-report-shell .report-reading-index a { font-size:12px; padding:11px 0; }
+  .song-report-shell .personal-report .tianji-personal-readings .tianji-reading { padding:28px 22px 34px; scroll-margin-top:65px; }
+  .song-report-shell .personal-report .tianji-personal-readings .tianji-reading>h3 { font-size:23px; line-height:1.6; }
+  .song-report-shell .personal-report .tianji-personal-readings .tianji-reading>p { font-size:15px; padding-left:13px; }
+  .song-report-shell .personal-report .tianji-analysis-step>p { font-size:15px; }
+  .song-report-shell .report-timeline,.song-report-shell .report-palace-readings,.song-report-shell .report-strength-steps { grid-template-columns:1fr; }
+  .song-report-shell .report-timeline article,.song-report-shell .report-palace-readings>article { padding:23px; }
+  .song-report-shell .report-four-pillars { grid-template-columns:repeat(2,1fr); gap:10px; }
+  .song-report-shell .report-four-pillars article { padding:20px; }
+  .song-report-shell .report-strength { padding:26px 22px; }
+  .song-report-shell .report-strength-verdict h3 { font-size:23px; }
+}
+@media(prefers-reduced-motion:reduce){.song-report-shell *{scroll-behavior:auto!important;transition:none!important;}}
+@media(max-width:680px){
+  .song-toolbar:has(.song-toolbar-actions){height:auto;min-height:73px;flex-wrap:wrap;padding:16px 0 12px;gap:16px}
+  .song-toolbar:has(.song-toolbar-actions) .song-brand{white-space:nowrap;flex-shrink:0}
+  .song-toolbar-actions{width:100%;justify-content:space-between;gap:10px}
+  .song-toolbar-actions a{white-space:nowrap}
+}

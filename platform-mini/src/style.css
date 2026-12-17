@@ -1,0 +1,53 @@
+page{background:#0e1023;color:#f4ebdc;font-size:30rpx;line-height:1.75}
+.wrap{padding:26rpx 30rpx 70rpx}
+.title,.heading,.numeral,.strong,.term{font-family:Georgia,"Songti SC",serif}
+.title{font-size:52rpx;letter-spacing:3rpx;margin:6rpx 0 16rpx}
+.heading,.strong{font-size:38rpx;color:#ffe0b0}
+.hint,.foot{color:#c2c3d9;font-size:27rpx;margin:12rpx 0 20rpx}
+.foot{text-align:center;padding-top:24rpx}
+.sky,.cover{border-radius:32rpx;position:relative;overflow:hidden;background:#151932;margin-bottom:30rpx}
+.sky-image,.banner{width:100%;height:100%;position:absolute;left:0;top:0}
+.sky .sky-image,.cover .sky-image{width:156%;left:-46%}
+.sky-caption,.cover-title{position:relative;padding:42rpx;background:linear-gradient(90deg,rgba(17,22,47,.82),transparent 78%);font-size:27rpx}
+.term{font-size:42rpx;color:#ffda98}
+.numeral{font-size:144rpx;line-height:1.2;color:#f4ebdc}
+.open-book{display:inline-block;font-size:28rpx;padding:16rpx 32rpx;margin-top:42rpx;border-radius:50rpx;background:linear-gradient(115deg,#ffe1ab,#e6ae79);color:#211b2c}
+.symbol{height:96rpx;width:96rpx;flex:none}
+.door,.option,.paper,.leaf{border:2rpx solid #41445f;border-radius:26rpx;padding:28rpx;margin:20rpx 0;background:#1a1d35;box-sizing:border-box}
+.door{display:flex;align-items:center;background:linear-gradient(130deg,#262943,#181b34);padding:36rpx 24rpx}
+.door-label{flex:1;padding:0 22rpx;font-size:26rpx;color:#c2c3d9}
+.door-label .strong{color:#f6eddf;font-size:38rpx;margin-bottom:5rpx}
+.next{font-size:46rpx;color:#e3bd91}
+.option,.paper{white-space:pre-line}
+.option text{display:block}
+.option text+text{font-size:27rpx;color:#c2c3d9}
+.paper view+view{margin-top:14rpx}
+button{font-size:29rpx;color:#f2e9db;background:#252942;margin:16rpx 0;padding:20rpx 18rpx;line-height:1.6;border-radius:18rpx;box-sizing:border-box;border:2rpx solid #484761}
+button.option{text-align:left;width:100%}
+button::after{border:0}
+button[disabled]{opacity:.45;color:#c3bfd8}
+.navigator-hover,.button-hover{opacity:.85;transform:scale(.985)}
+.chosen,button.chosen{background:#44374d;color:#ffdb9e;border-color:#d8a775}
+.primary{background:linear-gradient(115deg,#ffe1ab,#e6ae79);color:#211b2c;font-weight:600}
+.pills,.grid,.deck,.picks,.columns{display:flex;flex-wrap:wrap;justify-content:center}
+.pills button,.grid button{margin:6rpx;font-size:27rpx}
+.grid button{width:30%;padding:18rpx 4rpx}
+.pills button{flex:1}
+.deck{padding:60rpx 0}
+.deck image{width:130rpx;height:205rpx;margin:7rpx;border:2rpx solid #c7a36c;border-radius:10rpx}
+.mix image:nth-child(odd){animation:shuffle .19s ease-in-out infinite alternate}
+.mix image:nth-child(even){animation:shuffle .19s ease-in-out infinite alternate-reverse}
+@keyframes shuffle{from{transform:translateX(-15rpx) rotate(-8deg)}to{transform:translateX(15rpx) rotate(8deg)}}
+.card{display:block;width:320rpx;height:486rpx;margin:24rpx auto}
+.reverse{transform:rotate(180deg)}
+.leaf{background:linear-gradient(130deg,#282f55,#332a46);text-align:center}
+.leaf .pills,.picks{margin-top:22rpx}
+.picks,.columns{align-items:baseline;text-align:center}
+.picks .pick,.columns .pick{flex:1;font-size:24rpx;color:#d6cde0;margin:0}
+.pick+.pick{border-left:2rpx solid #544d69}
+.pick text{display:block;font:38rpx Georgia,"Songti SC",serif;color:#ffda98;margin-top:5rpx}
+.pick .dot{display:inline-block;width:24rpx;height:24rpx;border-radius:50%;margin-right:10rpx;border:2rpx solid #e7d6c1}
+.action{display:flex;border-bottom:2rpx solid #3b3c53;padding:18rpx 0}
+.action text{color:#f2c790;margin-right:20rpx;font-family:Georgia,serif}
+.cover-title{padding:65rpx 36rpx}
+.fold{text-align:left;background:#1d213b;color:#ffdba2}

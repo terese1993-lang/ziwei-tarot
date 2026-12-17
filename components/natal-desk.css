@@ -1,0 +1,92 @@
+.natal-web.local-main.desk {min-height:100svh;padding:12px max(16px,calc((100vw - 1020px)/2)) 48px;
+ --birth-line:#494b68;--birth-field:#252944;--birth-ink:#f4eada;--birth-panel:#2a2c46;--birth-accent:#f2c488}
+.desk.natal-web .local-nav {border-color:var(--border);margin-bottom:16px}
+.desk.natal-web .local-nav a,.desk.natal-web .local-muted,.desk.natal-web .natal-entry>p {color:var(--muted)}
+.desk.natal-web .local-nav>a {font:18px var(--serif);color:var(--ink)}
+.desk.natal-web :is(.local-card,.local-chart-board) {background:var(--sheet);border:1px solid var(--border);color:var(--ink);border-radius:15px}
+.desk.natal-web .local-form {background:none;color:var(--ink);padding:0}
+.desk .natal-entry form {padding:20px!important;border-radius:16px!important}
+.desk .natal-entry form :is(label,select,button,option){font-size:14px!important}
+.desk .natal-entry form select {padding-inline:8px!important;border-radius:9px!important;min-height:44px}
+.desk .natal-entry form button[type=submit],.desk.natal-web button.local-button {background:var(--sunset)!important;color:#181729!important;border:none;border-radius:12px!important;font-weight:600}
+.desk .natal-entry>.local-button {margin:12px 0 18px}
+.desk .natal-entry>.local-muted {margin-top:16px;font-size:14px}
+.desk-top,.natal-strip,.natal-strip>div:first-child,.leaf-date,.picks,.date-controls {display:flex;align-items:center;gap:12px;justify-content:space-between}
+.desk-top {margin:14px 0}.desk-top b {margin-right:auto;font-size:16px;font-weight:500}
+.desk-top button,.date-controls button,.date-controls input {min-height:40px;padding:5px 12px;border:1px solid #87839f66;border-radius:10px;background:#171a349e;color:#f6e8d8;font-size:14px}
+.desk-top button {background:none;border:0;padding:4px;color:var(--gold)}
+.natal-strip,.daily-leaf,.leaf-date {border-radius:18px;line-height:1.8}
+.natal-strip {background:linear-gradient(120deg,#232845,#2e2943);border:1px solid #4d4761;padding:20px;justify-content:space-evenly;flex-wrap:wrap;font-size:15px}
+.natal-strip>div:first-child {gap:clamp(18px,3vw,42px);text-align:center}
+.natal-strip b,.picks b,.leaf-date b,.daily-leaf h2 {display:block;font:500 clamp(21px,2.5vw,30px)/1.5 var(--serif);letter-spacing:.04em;color:var(--ink)}
+.natal-strip b {color:#ffd799}
+.desk .local-tabs {display:flex;gap:4px;padding:4px;border-radius:13px;margin:16px 0;background:var(--sheet);border:1px solid var(--border)}
+.desk .local-tabs button {background:none;flex:1;border:0;padding:10px 4px;min-height:42px;color:var(--muted);font-size:14px}
+.desk .local-tabs button[aria-pressed=true] {background:#3c354b;color:#ffda9d;box-shadow:inset 0 0 0 1px #a88b7055}
+.desk small {font-size:13px;color:var(--muted)}
+.leaf-date {flex-wrap:wrap;margin:16px 0;padding:22px;background:var(--night-sky) center 57%/cover;border:1px solid #6d5867}
+.natal-entry .leaf-date {background:var(--sheet);border-color:var(--border)}
+.daily-leaf .leaf-date {margin:0;padding:26px;display:grid;gap:16px}
+.leaf-date b,.leaf-date small {color:#f7e5cc}
+.leaf-date p {font-size:16px;letter-spacing:.07em}
+.date-controls {gap:6px;flex-wrap:wrap;justify-content:flex-start}
+.date-controls button {min-width:40px}.date-controls button:disabled{opacity:.4}
+.date-controls button:hover,.desk-top button:hover {background:#887ab539}
+.picks {background:linear-gradient(115deg,#222640,#27243d);padding:20px 0;border:1px solid var(--border);border-radius:15px;margin:14px 0 0;align-items:baseline;gap:0}
+.picks>div {text-align:center;flex:1}.picks>div+div {border-left:1px solid #55516b}
+.picks i {display:inline-block;vertical-align:middle;width:16px;height:16px;border-radius:50%;margin-right:7px;box-shadow:0 0 0 2px #201e32,0 0 0 3px #ede1d275}
+.picks b {margin:5px 0;color:#ffe1ac}
+.daily-leaf h2 {font-size:24px;margin-top:18px}
+.daily-leaf em {font:italic 20px Georgia;color:var(--gold);padding-top:3px}
+.daily-leaf>p {display:flex;gap:17px;padding:13px 0;border-bottom:1px solid #333650;color:#ece5e2;font-size:16px}
+.daily-leaf details {margin:14px 0;padding:12px 16px;border:1px solid var(--border);font-size:15px;border-radius:12px;background:#181b32;color:#d8d8e8}
+.daily-leaf details p {margin:12px 0}.daily-leaf summary {font-size:15px;color:var(--gold);cursor:pointer;line-height:2}
+.desk .chart-link-actions {color:var(--gold)}.desk .chart-link-actions button {border-color:#6c5b5a}
+.desk.natal-web .palace-atlas {--type:var(--ink);--soft:var(--muted);--gold:#f1c88f;--rule:#565871;border-radius:16px}
+.desk.natal-web .palace-atlas :is(h2,h3),.desk.natal-web .palace-note {color:var(--ink)}
+.desk.natal-web .palace-note,.desk.natal-web .palace-note dl {background:#232640;border-color:#715969;border-radius:12px}
+.desk.natal-web .palace-note dl {background:#171a30}
+.desk.natal-web .palace-atlas :is(.palace-advice,dt),.desk .local-chart-board summary {color:var(--gold)}
+.desk .palace-atlas .palace-wheel {background:#14162c;border-color:#b69570;border-radius:12px;box-shadow:none}
+.desk .palace-atlas .palace-wheel button {background:#252943;border:1px solid #504864;border-radius:6px}
+.desk .palace-atlas .palace-wheel button[aria-pressed=true] {background:#664355;border-color:#ffce85}
+.desk .palace-atlas .wheel-core {background:linear-gradient(#14132b40,#14132bc7),var(--night-sky) 92% center/cover}
+@media(min-width:850px){
+ .desk .daily-leaf {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:30px;align-content:start;align-items:start}
+ .daily-leaf>*{grid-column:2}.daily-leaf .leaf-date{grid-column:1;grid-row:1/5;min-height:240px;align-content:center;background-position:76% center}
+ .daily-leaf .picks{grid-column:1;grid-row:5/7}.daily-leaf .daily-tips{grid-column:1;grid-row:7}
+ .daily-leaf h2{grid-row:1;margin:0}.daily-leaf>small:first-of-type{grid-row:2}.daily-leaf>p:nth-of-type(1){grid-row:3}.daily-leaf>p:nth-of-type(2){grid-row:4}.daily-leaf>p:nth-of-type(3){grid-row:5}.daily-leaf>p:nth-of-type(4){grid-row:6}
+ .daily-leaf details:last-of-type{grid-column:2;grid-row:7}.daily-leaf>small:last-child{grid-column:1/-1}
+}
+@media(max-width:580px){
+ .desk.natal-web.local-main {padding:10px 13px 36px}
+ .desk .local-tabs button {font-size:13px;padding:9px 2px}
+ .natal-strip {padding:14px;font-size:14px;gap:8px}
+ .natal-strip>div:first-child {width:100%;justify-content:space-around}
+ .desk .leaf-date {padding:18px 15px;background-position:77% center}
+ .date-controls input {max-width:143px}.date-controls button,.date-controls input {padding:5px 8px}
+ .desk .local-nav>div {gap:12px}.desk .picks b {font-size:19px}.desk .picks {padding:13px 0}
+}
+
+.daily-tips p {display:flex;gap:12px;margin:12px 0;font-size:14px;color:#dbdbe9}
+.daily-tips b {color:#efd09e;font-weight:400;flex:none}
+.desk .leaf-date input::selection {color:#111729;background:#ffd99c}
+
+.desk.natal-web .natal-entry form button[aria-pressed=true] {background:#45374a!important;color:#ffddaa!important;border-color:#c9a573!important}
+.desk .natal-entry form label span,.desk .natal-entry form p {font-size:13px!important;line-height:1.6}
+.desk .natal-entry form input[type=checkbox]{accent-color:#ebbf83}
+.desk .natal-entry form label:has(input[type=checkbox]) {min-height:36px}
+.desk .daily-leaf .leaf-date {background-image:linear-gradient(90deg,#0f122cdb,#0f122ca1 49%,transparent 80%),var(--night-sky)}
+.desk .date-controls button,.desk .date-controls input {background:#171932e6}
+@media(max-width:365px){
+.desk .local-tabs button {font-size:12px}
+.desk .natal-entry form {padding:14px!important}
+.desk .natal-entry form select{padding-inline:4px!important;font-size:13px!important}
+.desk .local-nav>a {font-size:16px}
+.desk .picks b {font-size:17px}.desk .picks i {width:11px;height:11px}
+.desk .date-controls {display:grid;grid-template-columns:36px minmax(0,1fr) 36px 43px;gap:4px;width:100%}
+.desk .date-controls button {min-width:0;padding:4px;font-size:13px}
+.desk .date-controls input {min-width:0;width:100%;max-width:143px;padding:4px;font-size:12px}
+.desk .daily-leaf .leaf-date {background-image:linear-gradient(90deg,#0f122ce6,#0f122cad 67%,#0f122c44),var(--night-sky)}
+.desk .leaf-date p {font-size:14px;letter-spacing:0}
+}

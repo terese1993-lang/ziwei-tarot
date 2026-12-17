@@ -1,0 +1,173 @@
+/* Shared surface for the mobile Toy and its web entry points. */
+.dream-world {
+  --ink:#f2edff; --muted:#bec5df; --pine:#f2d39a; --paper:#10142d; --border:#444965;
+  background:radial-gradient(ellipse at 89% 6%,#30305a 0,transparent 43rem),linear-gradient(155deg,#0d1531,#191b37 60%,#13162c);
+  color:var(--ink);color-scheme:dark;
+}
+.dream-world .journal-nav{border-color:#a1a6d22b}
+.dream-world .journal-nav a{color:var(--muted)}
+.dream-world .journal-nav .journal-brand,.dream-world .journal-nav a[aria-current=page],.dream-world .journal-brand span{color:#f2d39a}
+.dream-world .journal-nav a[aria-current=page]{border-color:#eac58d}
+.dream-scene{position:relative;isolation:isolate;overflow:hidden;border-radius:18px;border:1px solid #ab94ae77;
+  min-height:clamp(250px,48vw,380px);background:#1c2347 var(--scene-image) center 47% / cover no-repeat;display:flex;align-items:end}
+.scene-atmosphere{position:absolute;z-index:-1;inset:0;background:linear-gradient(0deg,#10132aee,transparent 47%)}
+.scene-title{padding:18px clamp(18px,4vw,40px);color:#fff7e4;text-shadow:0 2px 6px #0e1335}
+.dream-scene h1{margin:0;font:600 clamp(30px,5vw,46px)/1.3 "Songti SC",SimSun,serif;letter-spacing:.09em}
+.dream-scene p{margin:5px 0 0;font:14px/1.6 "Microsoft YaHei",sans-serif;color:#f6ede5}
+.dream-world .spread-option,.dream-world .coin-steps,.dream-world .reading-paper,.dream-world .synthesis{
+  background:linear-gradient(125deg,#252a47,#1b203a);border-color:var(--border)}
+.dream-world .spread-option[aria-pressed=true]{background:linear-gradient(110deg,#3a3756,#282a45);border-color:#dbc393;box-shadow:inset 3px 0 #dbb573}
+.dream-world .spread-option[aria-pressed=true] .choice-mark{color:#22243d;background:#e9cc99}
+.dream-world .spread-icon i{background:linear-gradient(45deg,#332e4c 47%,#c09e694d 50%,#353654 54%);border-color:#e0bb7c}
+.dream-world .journal-question textarea,.dream-world .journal-question input{background:#151a30;color:#f1eefa}
+.dream-world textarea::placeholder{color:#a9b0c8}
+.dream-world button.journal-primary{color:#202236;background:linear-gradient(105deg,#f1d8ac,#d7b582);border-color:#f2d3a2}
+.dream-world button.journal-primary span{color:#403450}
+.dream-world button:focus-visible,.dream-world a:focus-visible{outline:2px solid #fff0ba;outline-offset:2px}
+.dream-world .table-cards,.dream-world .slot-strip{background:#0e1730bd;border:1px solid #8b88ab52}
+.dream-world .slot-strip b,.dream-world .slot-strip img{aspect-ratio:.60;border-color:#88859d}
+.dream-world .slot-strip .current b,.dream-world .table-cards button[aria-pressed=true]{background:#3b3652;border-color:#e7c990;outline-color:#e7c990}
+.dream-world .read-title span,.dream-world .reading-paper h3,.dream-world .lot-paper small{color:#e7cc99}
+.dream-world .reading-paper p,.dream-world .synthesis p{color:#e0e1ef}
+.celestial-table{border-radius:16px;padding:clamp(12px,3vw,28px);border:1px solid #b099774d;
+  background:linear-gradient(180deg,#111830cb,#171d39dc 35%,#191d37fa 95%),var(--scene-image) center top / cover;animation:none}
+.celestial-table .journal-back{padding-top:0}.celestial-table .slot-strip{margin:12px 0 20px}
+.ritual-instruction{font-size:14px;color:var(--muted)}
+.journal:has(.tarot-room){overflow-anchor:none}
+.tarot-room{animation:none;border:1px solid #776781;border-radius:16px;background:#171d38;overflow:hidden}
+.spread-dais{position:relative;isolation:isolate;padding:12px clamp(10px,3vw,24px) 10px;background-color:#202648;
+  background-image:linear-gradient(90deg,#0e1535d9,#151b3733 70%),linear-gradient(0deg,#14192eff,transparent 68%),var(--scene-image);
+  background-size:cover;background-position:center 48%}
+.spread-dais .journal-back{padding:2px 0;min-height:42px;color:#f8e0b2}
+.spread-dais h1,.spread-dais .dais-prompt{text-shadow:0 1px 6px #071024}
+.spread-dais .dais-prompt{font-size:14px;line-height:1.6;min-height:2lh;margin:6px 0 0;color:#f4edf3}
+.dream-world .spread-places{position:relative;isolation:isolate;display:grid;justify-content:center;
+  grid-template-columns:repeat(var(--count),minmax(0,82px));gap:clamp(3px,1.8vw,16px);
+  padding:12px clamp(6px,2vw,18px) 6px;margin:0;border:0;background:transparent}
+.spread-places:before{content:"";position:absolute;z-index:-1;inset:17% 0 3px;
+  border:1px solid #a38970;border-bottom:3px double #c2a47a;border-radius:48% 48% 15% 15% / 20% 20% 9% 9%;
+  transform:perspective(480px) rotateX(15deg);transform-origin:center bottom;
+  background:radial-gradient(ellipse at 66% 0%,#8c755c94,transparent 46%),
+  linear-gradient(174deg,#373654ed,#252543 54%,#181b32);box-shadow:inset 0 -5px 0 #15152c,0 5px 0 #423340,0 10px 14px #0b0c1da6}
+.dream-world .spread-places button{min-width:0;width:100%;max-width:none;margin:0;padding:3px;border:0;border-radius:6px;
+  background:none;color:#fff3db;display:flex;align-items:center;flex-direction:column;opacity:1;text-align:center;font:inherit}
+.spread-places button:disabled{cursor:default}
+.dream-world .spread-places button[aria-pressed=true]{background:transparent;outline:0}
+.dream-world .spread-places button:focus-visible{outline:2px solid #ffdfaa}
+.spread-places .card-seat{display:block;position:relative;width:100%;margin:0;aspect-ratio:.60;border-radius:5px;box-shadow:-2px 5px 7px #080c1eb3}
+.dream-world .spread-places img,.dream-world .spread-places b{display:grid;place-items:center;width:100%;height:100%;margin:0;
+  object-fit:cover;border-radius:5px;box-sizing:border-box;border:1px solid #ae946e}
+.dream-world .spread-places b{background:#1a1e38c4;border-style:dashed;color:#b4a28c}
+.dream-world .spread-places .current b{background:#3f3950c4;border:2px solid #e6c489}
+.spread-places button[aria-pressed=true] .card-seat:after{content:"";position:absolute;inset:-2px;border:2px solid #ffe0a1;border-radius:6px;pointer-events:none}
+.spread-places strong,.dream-world .spread-places small{display:block;font:600 13px/1.45 "Microsoft YaHei",sans-serif;margin:5px 0 0;color:#fff2d9}
+.dream-world .spread-places small{font-size:12px;font-weight:400;min-height:1.45em;margin:0;color:#e6d9cd}
+@media(max-width:350px){
+  .spread-places:has(>button:nth-child(5)) small:first-of-type{min-height:2.9em}
+}
+.draw-bench{padding:12px clamp(12px,3vw,28px) 10px;background:linear-gradient(165deg,#282a47,#171c36 72%)}
+.tarot-room+.journal-result{margin-top:14px;animation:none}
+@media(max-height:490px){
+  .spread-dais{padding-top:2px;padding-bottom:6px}
+  .spread-dais h1{font-size:24px}.spread-dais .dais-prompt{min-height:1lh;margin:2px 0;font-size:13px}
+  .dream-world .spread-places{grid-template-columns:repeat(var(--count),minmax(0,56px));padding-top:5px}
+  .draw-bench{padding-top:5px}
+}
+.deck-scroll{overflow-x:auto;overscroll-behavior-x:contain;touch-action:pan-x;scrollbar-width:thin;scrollbar-color:#8f7a66 #22263f}
+.deck-ribbon{display:flex;align-items:center;width:max-content;min-width:100%;padding:74px 12px 25px}
+.journal .ribbon-card{--lift:0px;--exposure:0;position:relative;flex:none;width:83px;height:135px;margin:0 -23px 0 0;padding:0;border:0;background:none;
+  transform:translateY(var(--lift)) rotate(var(--tilt));transform-origin:50% 88%;touch-action:pan-x;user-select:none;-webkit-tap-highlight-color:transparent}
+.ribbon-card:last-child{margin-right:0}
+@property --exposure{syntax:"<number>";inherits:true;initial-value:0}
+.ribbon-card{z-index:0;transition:transform .22s cubic-bezier(.17,.73,.29,1.12),--exposure .2s ease-out,z-index 0s .22s}
+.ribbon-card.gripped{z-index:2;transition:none}
+.ribbon-card.leaving,.ribbon-card[data-used=true]{visibility:hidden}
+.gilt-back,.turned-face{position:absolute;inset:0;border-radius:6px;backface-visibility:hidden;overflow:hidden}
+.gilt-back{display:grid;place-items:center;border:3px double #c7ad7e;background:
+ radial-gradient(ellipse 85% 78% at var(--lamp-edge,65%) -12%,rgb(255 216 154 / calc(.10 + var(--exposure,0)*.57)),transparent 94%),
+ radial-gradient(ellipse at center,transparent 32%,#dfbd8066 33%,transparent 34%),
+ repeating-linear-gradient(44deg,transparent 0 10px,#b39cc91f 10px 11px),
+ repeating-linear-gradient(-44deg,transparent 0 10px,#d1b8dc1f 10px 11px),
+ linear-gradient(140deg,#53486f,#212849 62%,#38344f);color:#f6d79e;
+ box-shadow:0 1px 1px #fff0c24a inset,1px 2px 1px #080a18a8,
+ calc(var(--cast-x,0px)*var(--exposure,0)) calc(4px + var(--exposure,0)*22px) calc(4px + var(--exposure,0)*8px) calc(1px + var(--exposure,0)*3px) #050818ce;
+ transition:box-shadow .2s ease-out}
+.gripped .gilt-back{transition:none}
+/* A narrow foil reflection follows the light above the table. The back casts
+   its shadow onto the actual overlapping siblings as it lifts. */
+.ribbon-card:after,.turning-card .gilt-back i:after{content:"";position:absolute;inset:0;border-radius:6px;pointer-events:none;padding:2px;
+ background:radial-gradient(ellipse 48% 70% at var(--lamp-edge,65%) 0,#fffef0 14%,#ffdf95 44%,#dda46855 75%,transparent);
+ mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;
+ opacity:calc(.18 + var(--exposure,0)*.82);transition:opacity .18s}
+.gripped:after{transition:none}
+.gilt-back:before,.gilt-back:after{content:"";position:absolute;inset:4px;border:1px solid #cba878;border-radius:4px}
+.gilt-back:after{inset:19% 12%;border-radius:50%;transform:rotate(22deg)}
+.gilt-back i{font:32px/1 Georgia,serif;text-shadow:0 0 8px #dba76b}
+.card-in-flight{--exposure:.84;position:absolute;z-index:30;pointer-events:none;perspective:680px}
+.turning-card{position:absolute;inset:0;transform-style:preserve-3d;animation:turn-over .82s ease-in-out both}
+.turned-face{background:#c4a880;transform:rotateY(180deg);border:2px solid #e2cc9f}
+.turned-face img{width:100%;height:100%;object-fit:cover}
+@keyframes turn-over{0%,20%{transform:rotateY(0)}72%,100%{transform:rotateY(180deg)}}
+
+.lot-stage{text-align:center;position:relative;isolation:isolate;padding:22px 12px 8px;border:1px solid #aa99ac6b;border-radius:18px;overflow:hidden;
+ background:linear-gradient(180deg,#0b0f29c7,#19182bbd 58%,#16182be8),var(--scene-image) center/cover}
+.lot-stage h1{color:#fff1d1}.lot-stage p{position:relative;z-index:1;color:#eef0ff;font-size:14px;min-height:44px;text-shadow:0 1px 4px #090d25}
+.lot-model{position:absolute;inset:0;transform:scale(.94);transform-origin:50% 100%;pointer-events:none}
+.journal .lot-object{display:block;position:relative;width:min(270px,100%);height:300px;margin:0 auto;border:0;background:transparent;touch-action:none;
+  user-select:none;-webkit-tap-highlight-color:transparent;opacity:1;transform:none;overflow:hidden}
+.lot-plinth{position:absolute;bottom:16px;left:10%;width:80%;height:42px;border:2px solid #d9b678;border-radius:50%;background:radial-gradient(ellipse,#242342 40%,#494366 65%,#a1855c 76%,#39314c 81%);box-shadow:0 5px 0 #866848,0 9px 0 #463b40,0 16px 20px #0a091ce0}
+.bamboo-tube{position:absolute;bottom:40px;left:50%;width:124px;height:116px;margin-left:-62px;transform-origin:50% 96%;transform:rotate(var(--rock,0deg));pointer-events:none}
+.tube-mouth,.mouth-rim,.mouth-shade{position:absolute;top:-10px;left:0;width:100%;height:32px;border-radius:50%}
+.tube-mouth{border:3px solid #bc985c;background:radial-gradient(ellipse at 53% 68%,#452d19 24%,#281a13 66%,#87623c);box-shadow:inset 0 3px 4px #1a1212}
+.mouth-rim{border:3px solid #c5a16c;border-bottom-color:#f8d89a;clip-path:inset(50% 0 0);box-shadow:inset 0 -1px 2px #573c24}
+.mouth-shade{background:linear-gradient(0deg,#302013c7,transparent 80%);pointer-events:none}
+.bamboo-stick{position:absolute;bottom:37px;left:calc(50% + var(--sx));width:8px;height:calc(var(--height) + 51px);border-radius:3px 3px 1px 1px;
+ background:linear-gradient(#b64b46 0 8px,transparent 8px),linear-gradient(90deg,#926738,#edc887 36%,#d8b072 76%,#9a703a);
+ transform-origin:50% calc(100% - 51px);transform:rotate(var(--slant));box-shadow:1px 1px 2px #291d2b80}
+.tube-front{position:absolute;inset:5px 0 0;border-radius:5% 5% 46% 46% / 4% 4% 13% 13%;
+ background:linear-gradient(0deg,transparent 8%,#614626 9%,#edce8c 11%,#79572d 14%,transparent 15% 84%,#754f28 85%,#ffe3aa 87%,#ad7c3c 91%,transparent 92%),
+ linear-gradient(90deg,#322117db,transparent 30%,#ffdb9e39 42%,transparent 56%,#362218b8),
+ repeating-linear-gradient(92deg,#966234 0 4px,#ad7842 5px 8px,#986532 9px 12px);box-shadow:inset 0 -6px 12px #422d2688,2px 8px 8px #15102599;display:grid;place-items:center}
+.tube-front{clip-path:path("M 0 0 C 0 21 124 21 124 0 V 111 H 0 Z")}
+.tube-front b{color:#ffda98;font:22px/1.5 SimSun,serif;border:3px double #c69c56;border-radius:50%;padding:2px 9px;background:#48372e}
+.lot-stage[data-phase=shaking] .bamboo-tube{animation:rock-tube .24s ease-in-out 3}
+.lot-stage[data-phase=shaking] .bamboo-stick{animation:rattle .18s ease-in-out infinite alternate;animation-delay:calc(var(--j) * -43ms)}
+.lot-stage[data-phase=raised] .chosen{transform:translateY(calc(-33px + var(--pull,0px))) rotate(2deg);box-shadow:inset 1px 0 #fff0c1,2px 3px 3px #302014aa}
+.lot-stage[data-phase=drawing] .chosen{animation:take-stick .47s ease-out both}
+.lot-stage[data-phase=read] .chosen{visibility:hidden}
+.lot-paper{margin-top:14px}.lot-paper h2{font-size:30px;margin:4px 0 10px}.lot-paper p+p{margin-top:10px}
+@keyframes rock-tube{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(9deg) translateY(-3px)}}
+@keyframes rattle{to{transform:translateY(-10px) rotate(calc(var(--slant) + 3deg))}}
+@keyframes take-stick{from{transform:translateY(calc(-33px + var(--release-pull,0px))) rotate(2deg)}to{transform:translateY(-135px) rotate(7deg);opacity:0}}
+.coin-tray{display:flex;align-items:center;justify-content:center;gap:15px;height:110px;perspective:580px}
+.ritual-coin{--spin:335deg;--arc:-33px;position:relative;display:flex;justify-content:center;align-items:flex-start;width:54px;height:54px;padding-top:1px;border:3px double #d9b87a;border-radius:50%;font:12px/1.4 SimSun,serif;color:#4b321e;
+ background:radial-gradient(ellipse at 32% 22%,#f1d49a,#c5a164 48%,#997840 78%,#d4b674);box-shadow:0 2px #755230,0 6px 8px #0c1028}
+.ritual-coin i{position:absolute;inset:34%;background:#222640;border:2px inset #ae8f5c}
+.ritual-coin:nth-child(2){--spin:-385deg;--arc:-41px}.ritual-coin:nth-child(3){--spin:370deg;--arc:-24px}
+.coin-tray[data-tossing=true] .ritual-coin{animation:cast-coin .57s ease-out both}
+.coin-tray[data-tossing=true] .ritual-coin:nth-child(2){animation-delay:40ms}.coin-tray[data-tossing=true] .ritual-coin:nth-child(3){animation-delay:75ms}
+@keyframes cast-coin{0%,100%{transform:none}43%{transform:translateY(var(--arc)) rotateX(var(--spin)) rotateZ(18deg)}84%{transform:translateY(-4px) rotateX(14deg)}}
+.dream-world .coin-mode button{color:var(--ink);background:#22263e;border-color:var(--border)}.dream-world .coin-mode button[aria-pressed=true]{border-color:#dfc18c;background:#3e3850}
+.dream-world .cast-lines .yang{background:#e3c58d}.dream-world .cast-lines .yin{background:linear-gradient(to right,#e3c58d 44%,transparent 44% 56%,#e3c58d 56%)}
+.divination-main .dream-scene{margin:16px 0 22px}
+@media(max-width:400px){
+  .journal-nav{flex-wrap:wrap;column-gap:3px;row-gap:0}
+  .journal-nav .journal-brand{font-size:18px;letter-spacing:0}
+  .journal-nav .journal-brand span{font-size:19px;margin-right:3px}
+  .journal-nav>div{gap:0}
+}
+@media(max-width:440px){.dream-scene{min-height:clamp(221px,62vw,267px)}.scene-title{padding:14px 16px}.scene-title p{font-size:13px}.celestial-table .slot-strip>div{max-width:47px}}
+@media(max-height:490px){
+  .dream-scene{min-height:155px;background-position:center 54%}.dream-scene h1{font-size:26px}
+  .journal .ribbon-card{width:70px;height:112px;margin-right:-15px}
+  .celestial-table .slot-strip{margin:6px 0 8px}.celestial-table h1{font-size:25px}
+  .celestial-table .ritual-instruction,.lot-stage p{color:#f2f0fa;line-height:1.65;background:#11172ce6;border-radius:5px;padding:3px 7px}
+  .lot-stage{padding-top:10px}.lot-stage h1{font-size:27px}.journal .lot-object{height:270px}
+  .lot-model{transform:scale(.8)}.lot-stage p{min-height:28px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .ribbon-card .gilt-back{animation:deal-card .36s cubic-bezier(.2,.65,.28,1) backwards;animation-delay:var(--deal)}
+  @keyframes deal-card{from{opacity:.2;transform:translateX(-24px) rotate(-8deg)}to{opacity:1;transform:none}}
+}
+@media(prefers-reduced-motion:reduce){.turning-card,.lot-stage .bamboo-tube,.lot-stage .bamboo-stick,.coin-tray .ritual-coin{animation:none!important}.turning-card{transform:rotateY(180deg)}}
+@media(prefers-reduced-motion:reduce){.ribbon-card,.ribbon-card:after,.gilt-back{transition:none}}

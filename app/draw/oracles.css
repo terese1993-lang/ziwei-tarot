@@ -1,0 +1,73 @@
+/* Cast and chart share a dark reading surface and a warm metal instrument. */
+.hex-reading,.palace-atlas,.natal-web,.coin-web{
+  --night:#171c35;--panel:#242942;--type:#f2eff7;--soft:#c3c8df;--gold:#efd29d;--rule:#555570;
+}
+.hex-reading,.palace-atlas{color:var(--type);line-height:1.75;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.dream-world .hex-reading,.coin-web .hex-reading,.palace-note{
+  background:linear-gradient(145deg,#282c47,#191e36);border:1px solid var(--rule);border-radius:14px;padding:clamp(16px,3vw,28px)}
+.hex-reading h2,.palace-atlas h2,.palace-atlas h3{color:#fff0d4;font-family:"Songti SC","SimSun",serif}
+.hex-reading h3,.hex-reading h4,.palace-note h4{margin:1em 0 .35em;color:var(--gold);font-size:16px}
+.hex-reading h2,.palace-note h3{margin:0;font-size:clamp(22px,4vw,30px)}
+.hex-reading p,.palace-note p{margin:.35em 0;line-height:1.85;overflow-wrap:anywhere}
+.hex-pair{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(8px,2vw,20px);padding:15px 0;border-bottom:1px solid var(--rule)}
+.hex-seal{display:flex;align-items:center;gap:10px}.hex-seal>div{width:clamp(34px,7vw,60px);display:grid;gap:3px}
+.hex-seal i{display:block;height:4px;background:#ede2c9}.hex-seal i[data-moving=true]{background-color:#e4ad67}
+.hex-seal .broken{mask:linear-gradient(90deg,#000 44%,transparent 44% 56%,#000 56%)}
+.hex-seal small{color:var(--soft);font-size:12px}.hex-seal section h3{font:600 23px/1.2 "Songti SC",serif;margin:2px 0}
+.hex-lines{background:#141a31;border:1px solid #4d4861;border-radius:10px;margin:16px 0;padding:12px}
+.hex-lines>h3{margin:0}.line-tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:12px 0}
+.line-tabs button{appearance:none;min-height:45px;padding:3px 1px;border:1px solid var(--rule);border-radius:6px;background:#282d44;color:var(--type);font:inherit}
+.line-tabs button small{display:block;font:11px sans-serif;color:var(--soft)}.line-tabs button[aria-pressed=true]{background:#494157;border-color:var(--gold);color:#ffe8bc}
+.hex-reading blockquote{margin:10px 0;padding:4px 12px;border-left:2px solid #ba9860;color:#ffedcb;font-family:"Songti SC",serif}
+.hex-source,.palace-note details{border-top:1px solid var(--rule);margin-top:12px}.hex-source summary,.palace-note summary,.local-chart-board summary{min-height:44px;cursor:pointer;padding:10px 0;color:var(--gold)}
+.hex-source a{color:var(--gold);text-decoration:underline}
+.dream-world .coin-observatory{padding:0 0 14px;overflow:hidden}.cast-instrument{
+  background:linear-gradient(90deg,#12182eee,#191e3659),var(--scene-image) right center / cover;padding:16px;border-bottom:1px solid #797088;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}
+.cast-progress{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;color:#fff0d4}
+.cast-progress span{font-size:13px;color:#f8e4b8}.cast-instrument .coin-tray{align-self:center;height:112px;gap:3px;flex-wrap:wrap;align-content:center}
+.cast-instrument .ritual-coin{width:clamp(32px,9vw,54px);height:auto;aspect-ratio:1}
+.dream-world .cast-instrument .cast-lines{background:#12172ce6;border:1px solid #a297773d;border-radius:10px;padding:8px;margin:0;gap:5px}
+.cast-instrument .cast-lines>div{gap:4px}.cast-instrument .cast-lines span{width:auto;font-size:11px}
+.cast-instrument .cast-lines small{width:12px}.cast-instrument .cast-lines b{height:5px}
+.coin-observatory>.coin-mode,.coin-observatory>.journal-back,.coin-observatory>p{margin:12px 14px 0}
+.dream-world .coin-observatory>button.journal-primary{width:calc(100% - 28px);margin:10px 14px 0}
+.cast-instrument .cast-lines:only-of-type,.cast-instrument .cast-progress+.cast-lines{grid-column:1/-1}
+.coin-web.song-report-shell,.natal-web.local-main{--bg-0:#131930;--bg-1:#21263e;--bg-2:#2e324c;--tx-0:#f2eff6;--tx-1:#e3e4f1;--tx-2:#c5cadd;--tx-3:#b2bad2;
+  --ac:#edd0a0;--ac-dim:#e4c692;--ac-bg:#373045;--ac-bdr:#8b785f;--bdr-med:#51546c;--bdr-heavy:#696c80;background:radial-gradient(ellipse at top right,#333252,transparent 44rem),#141930;color:var(--tx-0);min-height:100svh}
+.coin-web .div-question textarea,.coin-web .linked-chart,.coin-web .linked-chart select,.coin-web .div-topic select,.coin-web .div-topic button,.coin-web .div-ritual select,.natal-web .local-select-label select{background:#1c2139;color:#eeeaf3;border-color:#5c596e}
+.coin-web .div-primary,.natal-web .local-button{background:#e6c899;color:#28243a;border-color:#c3a879}
+.coin-web .div-primary:hover:not(:disabled){background:#f3ddad}.coin-web .gua-line i{background:#e6c999}
+
+.natal-web.local-main{max-width:none;padding-inline:max(14px,calc((100vw - 1000px)/2));padding-bottom:36px}
+.natal-web .local-nav{color:#f4d8ad}.natal-web .local-nav a,.natal-web .local-chart-header a{color:#f4d8ad}
+.natal-web .local-chart-board,.natal-web .local-card,.natal-web .local-form{background:#21263d;color:#f2edf3;border-color:#494b63}
+.natal-web .local-chart-layout{grid-template-columns:1fr}.natal-web .local-chart-board{padding:8px 16px;border-radius:12px}
+.natal-web .local-muted,.natal-entry>p{color:#c4c9df}.natal-entry{margin:15px auto;max-width:560px}
+.natal-entry form{padding:clamp(14px,4vw,28px)!important}.natal-entry select,.natal-entry input:not([type=checkbox]){min-height:44px;font-size:16px!important;color-scheme:dark}
+.natal-entry option{color:#f2edf3;background:#22253e}
+.natal-web .dream-scene,.natal-room .dream-scene{min-height:clamp(155px,34vw,290px);background-position:center 53%}
+.palace-atlas{border-radius:16px;border:1px solid #665e75;background:linear-gradient(#1d2241,#191e34);padding:clamp(12px,3vw,24px);margin:14px 0}
+.palace-atlas header h2{margin:0;font-size:25px}.palace-atlas header p{font-size:14px;margin:4px 0 12px;color:var(--soft)}
+.palace-wheel{max-width:540px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;
+  padding:8px;background:linear-gradient(130deg,#62526c,#2b2946 52%,#7b694e);border:3px double #bea476;border-radius:14px}
+.wheel-core{grid-area:2/2/4/4;display:flex;flex-direction:column;justify-content:end;align-items:center;border-radius:9px;overflow:hidden;padding:12px 2px 6px;
+  background:linear-gradient(0deg,#11182fee,transparent 80%),var(--scene-image) 65% center / cover}
+.wheel-core strong{color:#fff1c8;font:600 clamp(19px,4vw,27px)/1.4 "Songti SC",serif}.wheel-core span{font-size:12px;color:white}
+.palace-wheel button{border:1px solid #665f7c;min-height:52px;min-width:0;border-radius:7px;padding:3px 1px;color:#ebe9f5;background:linear-gradient(140deg,#393b57,#23293f);cursor:pointer;line-height:1.35}
+.palace-wheel button[aria-pressed=true]{background:linear-gradient(140deg,#604f54,#3c344c);border-color:#ffe0a3;box-shadow:inset 0 0 0 1px #c7a76a}
+.palace-wheel strong,.palace-wheel small{display:block}.palace-wheel small{color:#d9c6a6;font-size:12px}.palace-note{margin:14px 0 0}
+.palace-note dl{margin:12px 0;padding:9px 12px;border-left:2px solid #b99465;background:#181d33}.palace-note dt{font-size:12px;color:#d6c19d}.palace-note dd{margin:0}.palace-note p{white-space:pre-line}
+.palace-advice{color:#f2deb6}.palace-note summary:focus-visible,.line-tabs button:focus-visible,.palace-wheel button:focus-visible{outline:2px solid #ffe4a3}
+.palace-note-head,.palace-links{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}
+.palace-note-head button,.palace-links button{min-height:44px;color:var(--gold);background:transparent;border:0;padding:4px 0;font-family:inherit;font-size:13px;line-height:1.5;cursor:pointer}
+.palace-links{justify-content:flex-start;margin-top:12px}.palace-links button{padding:5px 9px;border:1px solid var(--rule);border-radius:7px}
+.palace-note,.palace-wheel{scroll-margin-top:max(8px,var(--host-top,0px))}
+@media(max-width:380px){.line-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.cast-instrument{padding:10px}.hex-lines{padding:9px}.palace-wheel{gap:3px;padding:5px}}
+@media(max-height:490px){.natal-web .dream-scene,.natal-room .dream-scene{min-height:125px}.palace-wheel button{min-height:44px}.cast-instrument{padding-block:8px}}
+@media(max-height:490px){
+  .dream-world .coin-table{margin-top:4px}
+  .cast-instrument .cast-progress h1{font-size:26px}
+  .cast-instrument .cast-lines>div{line-height:1.35}
+  .cast-instrument .coin-tray{height:82px}
+}
+

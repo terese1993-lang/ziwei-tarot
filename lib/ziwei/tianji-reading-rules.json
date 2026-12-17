@@ -1,0 +1,252 @@
+{
+  "ming": {
+    "title": "命宫看个性与行为方式",
+    "summary": "从命宫的个性，理解一个人习惯怎样行动和应对事情。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-02-palaces-3-4-001229-39",
+    "anchor": {
+      "book": "02-palaces",
+      "part": 3,
+      "time": "00:12:29"
+    }
+  },
+  "network": {
+    "title": "命财官迁一起读",
+    "summary": "看命宫时，同时兼看财帛、官禄、迁移三个宫。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-02-palaces-3-4-001258-41",
+    "anchor": {
+      "book": "02-palaces",
+      "part": 3,
+      "time": "00:12:58"
+    }
+  },
+  "love": {
+    "title": "夫妻宫兼看福德",
+    "summary": "关系除了看夫妻宫，也要看福德宫所反映的内心需要。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-02-palaces-3-9-003811-102",
+    "anchor": {
+      "book": "02-palaces",
+      "part": 3,
+      "time": "00:38:11"
+    }
+  },
+  "shen": {
+    "title": "身宫看后天投入",
+    "summary": "命宫与身宫分开看；身宫用于理解后天影响与投入。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-02-palaces-9-5-001222-487",
+    "anchor": {
+      "book": "02-palaces",
+      "part": 9,
+      "time": "00:12:22"
+    }
+  },
+  "decade": {
+    "title": "大限也看三方四正",
+    "summary": "看十年大限时，也要把大限宫和它的三方四正一起读。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-02-palaces-7-11-003728-417",
+    "anchor": {
+      "book": "02-palaces",
+      "part": 7,
+      "time": "00:37:28"
+    }
+  },
+  "fixed": {
+    "title": "生年四化固定在原宫",
+    "summary": "本命排出的科、权、禄、忌保留原来落宫。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-04-sihua-5-1-000117-185",
+    "anchor": {
+      "book": "04-sihua",
+      "part": 5,
+      "time": "00:01:17"
+    }
+  },
+  "科": {
+    "title": "科重专业、学习与名声",
+    "summary": "化科从科名、才艺、文章和专业被认可来理解。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-04-sihua-5-2-000155-191",
+    "anchor": {
+      "book": "04-sihua",
+      "part": 5,
+      "time": "00:01:55"
+    }
+  },
+  "权": {
+    "title": "权重主导与承担",
+    "summary": "化权涉及主见、领导和决定权，解释时仍需保留具体星曜与宫位。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-04-sihua-5-2-000525-201",
+    "anchor": {
+      "book": "04-sihua",
+      "part": 5,
+      "time": "00:05:25"
+    }
+  },
+  "禄": {
+    "title": "禄与财禄资源",
+    "summary": "课程以钱财、守成解释禄，结合落宫理解资源如何取得与留存。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-04-sihua-5-2-001024-215",
+    "anchor": {
+      "book": "04-sihua",
+      "part": 5,
+      "time": "00:10:24"
+    }
+  },
+  "忌": {
+    "title": "忌提示阻力与牵挂",
+    "summary": "课程把化忌与劫耗、想不开联系起来，结合星曜和宫义分析阻力与挂心。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-04-sihua-5-3-001351-227",
+    "anchor": {
+      "book": "04-sihua",
+      "part": 5,
+      "time": "00:13:51"
+    }
+  },
+  "紫微": {
+    "title": "紫微要看辅弼",
+    "summary": "紫微重主导；课程还要求看有没有左辅、右弼配合。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-5-4-002928-264",
+    "anchor": {
+      "book": "01-stars",
+      "part": 5,
+      "time": "00:29:28"
+    }
+  },
+  "天机": {
+    "title": "天机属文官带",
+    "summary": "课程将天机归入文职一类，结合谋划与机变理解工作方式。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-5-5-003441-276",
+    "anchor": {
+      "book": "01-stars",
+      "part": 5,
+      "time": "00:34:41"
+    }
+  },
+  "太阳": {
+    "title": "太阳随落宫分财与官",
+    "summary": "太阳在财帛侧重财禄，在官禄侧重职责；同一星要随宫义解读。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-5-6-003654-281",
+    "anchor": {
+      "book": "01-stars",
+      "part": 5,
+      "time": "00:36:54"
+    }
+  },
+  "武曲": {
+    "title": "武曲兼财与执行",
+    "summary": "武曲兼有财星、武职和刚毅果断的含义。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-5-7-004019-288",
+    "anchor": {
+      "book": "01-stars",
+      "part": 5,
+      "time": "00:40:19"
+    }
+  },
+  "天同": {
+    "title": "天同重人和",
+    "summary": "课程以人和解释天同，关注合作相处对成事的影响。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-5-8-004232-293",
+    "anchor": {
+      "book": "01-stars",
+      "part": 5,
+      "time": "00:42:32"
+    }
+  },
+  "廉贞": {
+    "title": "廉贞兼桃花与武职",
+    "summary": "廉贞有吸引力、关系和武职的多重含义，随具体宫位解释。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-5-9-004617-299",
+    "anchor": {
+      "book": "01-stars",
+      "part": 5,
+      "time": "00:46:17"
+    }
+  },
+  "天府": {
+    "title": "天府重文职与教职",
+    "summary": "课程将天府归入文职、教职，重视稳定职责和组织配合。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-5-10-005117-307",
+    "anchor": {
+      "book": "01-stars",
+      "part": 5,
+      "time": "00:51:17"
+    }
+  },
+  "太阴": {
+    "title": "太阴重正禄与文职",
+    "summary": "课程以固定报酬、文职工作说明太阴的财禄方式。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-5-11-005407-315",
+    "anchor": {
+      "book": "01-stars",
+      "part": 5,
+      "time": "00:54:07"
+    }
+  },
+  "贪狼": {
+    "title": "贪狼涉及交往、欲望与财气",
+    "summary": "贪狼涉及欲望、交往和财气，具体组合还要看宫位与会星。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-7-1-000208-328",
+    "anchor": {
+      "book": "01-stars",
+      "part": 7,
+      "time": "00:02:08"
+    }
+  },
+  "巨门": {
+    "title": "巨门兼口才与口舌",
+    "summary": "巨门侧重表达和争议；课程区分庙旺时的口才与落陷时的沟通阻力。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-7-13-004807-443",
+    "anchor": {
+      "book": "01-stars",
+      "part": 7,
+      "time": "00:48:07"
+    }
+  },
+  "天相": {
+    "title": "天相重辅佐",
+    "summary": "课程把天相比作宰相，解释为配合、辅佐与协调。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-5-12-005655-321",
+    "anchor": {
+      "book": "01-stars",
+      "part": 5,
+      "time": "00:56:55"
+    }
+  },
+  "天梁": {
+    "title": "天梁文武兼具",
+    "summary": "天梁可文可武；落宫不同，承担的职责和发挥方式也不同。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-5-12-005534-319",
+    "anchor": {
+      "book": "01-stars",
+      "part": 5,
+      "time": "00:55:34"
+    }
+  },
+  "七杀": {
+    "title": "七杀重刚与急",
+    "summary": "课程强调七杀性急、刚强；同时要结合三方与辅星判断。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-7-1-000007-324",
+    "anchor": {
+      "book": "01-stars",
+      "part": 7,
+      "time": "00:00:07"
+    }
+  },
+  "破军": {
+    "title": "破军重独立",
+    "summary": "课程以孤独、独立和不重利等性情说明破军。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-7-1-000113-326",
+    "anchor": {
+      "book": "01-stars",
+      "part": 7,
+      "time": "00:01:13"
+    }
+  },
+  "changqu": {
+    "title": "昌曲重学习与才艺",
+    "summary": "文昌偏科甲读书，文曲偏才艺博学，落宫说明这些能力体现在哪一方面。",
+    "href": "https://github.com/Renhuai123/nihai-tianji-corpus/tree/462faa4c70af40b8b87ad82ffa82a5823a485e94#tj-01-stars-7-6-002016-372",
+    "anchor": {
+      "book": "01-stars",
+      "part": 7,
+      "time": "00:20:16"
+    }
+  }
+}

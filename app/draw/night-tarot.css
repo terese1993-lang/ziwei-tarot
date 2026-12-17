@@ -1,0 +1,32 @@
+.journal.print-journal.dream-world {min-height:100svh}
+.journal.print-journal .journal-nav {border-bottom:1px solid var(--border);background:var(--paper)}
+.journal.print-journal .journal-nav a[aria-current=page],.journal.print-journal .journal-brand span {color:var(--gold);text-decoration-color:var(--gold)}
+.journal.print-journal .tarot-themes {border-radius:14px;border-color:var(--border);padding:5px}
+.journal.print-journal .tarot-themes button {border-radius:10px;color:var(--muted)}
+.journal.print-journal .tarot-themes button[aria-pressed=true],.journal.print-journal .spread-option[aria-pressed=true] {background:#42364c;color:#ffe0a9;border-color:#b18a6b;box-shadow:none}
+.journal.print-journal .spread-option {border-radius:12px;background:#1e203a;padding:14px;color:var(--ink)}
+.journal.print-journal .spread-option .spread-blurb,.journal.print-journal .spread-title small,.journal.print-journal .positions {color:var(--muted)}
+.journal.print-journal .spread-option[aria-pressed=true] .choice-mark,.journal.print-journal button.journal-primary,.journal.print-journal .card-assessment button.spirit-start,.journal.print-journal .assessment-steps button:last-child,.journal.print-journal .spirit-invite button {background:var(--sunset);color:#221a2a;border:0;border-radius:10px}
+.journal.print-journal .journal-primary span {color:inherit}
+.journal.print-journal .spread-icon i {background-color:#16172c;border-color:#cfb480;box-shadow:none}
+.journal.print-journal.dream-world :is(.journal-question,.journal-tools button,.journal-tail,.card-basics,.spread-picker h2) {color:var(--ink)}
+.journal.print-journal .tarot-room {background:#1a1c35;border-radius:16px;border-color:#514658}
+.journal.print-journal .spread-dais {background:linear-gradient(0deg,#181b35 4%,#181b35a0 50%,transparent),var(--night-sky) 79% center/cover}
+.journal.print-journal .spread-places:before {background:#25213a;border-color:#96704f;box-shadow:inset 0 0 0 4px #25213a,inset 0 0 0 5px #947552;border-radius:12px}
+.journal.print-journal .spread-places .card-seat b {background:#292742;color:#efce93;border-color:#c59072}
+.journal.print-journal :is(.cyber-ticket,.ticket-teaser,.reading-paper,.synthesis,.trait-reading,.ticket-task) {--ticket-ink:#f2e7d4;--mint:#d9c6ea;background:#1d203a;border:1px solid #484763;border-radius:14px;color:var(--ink)}
+.journal.print-journal .ticket-band {background:#343049;color:#ffd899}
+.journal.print-journal :is(.ticket-open,.card-assessment button,.ticket-poll button,.ticket-share button,.ticket-secondary button,.review-jump select) {background:#292b48;color:var(--ink);border-color:#575674;border-radius:10px}
+.journal.print-journal .card-assessment button[aria-pressed=true],.journal.print-journal .ticket-poll button[aria-pressed=true] {background:#493b52;color:#ffe4b5;border-color:#d6a975}
+.journal.print-journal.dream-world :is(.journal-result,.cyber-ticket,.ticket-teaser,.reading-paper,.synthesis,.trait-reading) :is(p,h2,h3,h4,h5,small,legend,summary,span,strong) {color:var(--ink)}
+.journal.print-journal.dream-world :is(.ticket-teaser,.cyber-ticket,.reading-paper,.synthesis,.trait-reading) :is(h3,h4,h5,summary,small) {color:var(--gold)}
+.journal.print-journal .trait-track,.journal.print-journal .trait-results button[aria-pressed=true] .trait-track {background:#4e4e6b}
+.journal.print-journal .trait-track i {background:#d2b1ec}
+.journal.print-journal .read-title,.journal.print-journal .card-assessment,.journal.print-journal .spirit-result {border-color:#575170}
+.journal.print-journal .scenario-actions{gap:10px}
+.journal.print-journal .scenario-actions button {padding:12px}
+
+.journal.print-journal.dream-world .spread-options {gap:10px;border:0}
+.journal.print-journal.dream-world .spread-option {border:1px solid var(--border)}
+.journal.print-journal.dream-world .spread-option[aria-pressed=true] {border-color:#d3ad83}
+.journal.print-journal.dream-world .journal-question {font-weight:400;font-size:15px}
